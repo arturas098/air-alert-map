@@ -1,0 +1,1240 @@
+{
+ "LTU": {
+  "air": "down",
+  "weather": "ok",
+  "level": "yellow",
+  "kind": "weather",
+  "text": "Dangerous fog — Vilnius county  (+4 kiti įspėjimai) · Oro pavojaus būsena nenustatyta.",
+  "time": "2026-12-05T18:00:00+00:00",
+  "url": "https://meteoalarm.org?geocode=EMMA_ID:LT010",
+  "src": "MeteoAlarm",
+  "dateOnly": false,
+  "items": [
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Dangerous fog — Vilnius county",
+    "event": "Dangerous fog",
+    "area": "Vilnius county",
+    "severity": "Moderate",
+    "expires": "2026-12-06T07:59:59+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T18:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:LT010",
+    "src": "MeteoAlarm",
+    "regions": [
+     "LT-08",
+     "LT-42",
+     "LT-47",
+     "LT-49",
+     "LT-52",
+     "LT-53",
+     "LT-57",
+     "LT-58"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Dangerous fog — Utena county",
+    "event": "Dangerous fog",
+    "area": "Utena county",
+    "severity": "Moderate",
+    "expires": "2026-12-06T07:59:59+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T18:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:LT009",
+    "src": "MeteoAlarm",
+    "regions": [
+     "LT-04",
+     "LT-09",
+     "LT-27",
+     "LT-54",
+     "LT-59",
+     "LT-60"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Dangerous fog — Panevėžys county",
+    "event": "Dangerous fog",
+    "area": "Panevėžys county",
+    "severity": "Moderate",
+    "expires": "2026-12-06T07:59:59+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T18:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:LT005",
+    "src": "MeteoAlarm",
+    "regions": [
+     "LT-06",
+     "LT-23",
+     "LT-32",
+     "LT-33",
+     "LT-34",
+     "LT-40"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Dangerous fog — Kaunas county",
+    "event": "Dangerous fog",
+    "area": "Kaunas county",
+    "severity": "Moderate",
+    "expires": "2026-12-06T07:59:59+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T18:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:LT002",
+    "src": "MeteoAlarm",
+    "regions": [
+     "LT-05",
+     "LT-10",
+     "LT-13",
+     "LT-15",
+     "LT-16",
+     "LT-18",
+     "LT-36",
+     "LT-38"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Dangerous fog — Alytus county",
+    "event": "Dangerous fog",
+    "area": "Alytus county",
+    "severity": "Moderate",
+    "expires": "2026-12-06T07:59:59+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T18:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:LT001",
+    "src": "MeteoAlarm",
+    "regions": [
+     "LT-02",
+     "LT-03",
+     "LT-07",
+     "LT-24",
+     "LT-55"
+    ]
+   }
+  ],
+  "regions": {
+   "LT-08": "teal",
+   "LT-42": "teal",
+   "LT-47": "teal",
+   "LT-49": "teal",
+   "LT-52": "teal",
+   "LT-53": "teal",
+   "LT-57": "teal",
+   "LT-58": "teal",
+   "LT-04": "teal",
+   "LT-09": "teal",
+   "LT-27": "teal",
+   "LT-54": "teal",
+   "LT-59": "teal",
+   "LT-60": "teal",
+   "LT-06": "teal",
+   "LT-23": "teal",
+   "LT-32": "teal",
+   "LT-33": "teal",
+   "LT-34": "teal",
+   "LT-40": "teal",
+   "LT-05": "teal",
+   "LT-10": "teal",
+   "LT-13": "teal",
+   "LT-15": "teal",
+   "LT-16": "teal",
+   "LT-18": "teal",
+   "LT-36": "teal",
+   "LT-38": "teal",
+   "LT-02": "teal",
+   "LT-03": "teal",
+   "LT-07": "teal",
+   "LT-24": "teal",
+   "LT-55": "teal"
+  },
+  "regionsOnly": true,
+  "layers": {
+   "weather": {
+    "regions": {
+     "LT-08": "yellow",
+     "LT-42": "yellow",
+     "LT-47": "yellow",
+     "LT-49": "yellow",
+     "LT-52": "yellow",
+     "LT-53": "yellow",
+     "LT-57": "yellow",
+     "LT-58": "yellow",
+     "LT-04": "yellow",
+     "LT-09": "yellow",
+     "LT-27": "yellow",
+     "LT-54": "yellow",
+     "LT-59": "yellow",
+     "LT-60": "yellow",
+     "LT-06": "yellow",
+     "LT-23": "yellow",
+     "LT-32": "yellow",
+     "LT-33": "yellow",
+     "LT-34": "yellow",
+     "LT-40": "yellow",
+     "LT-05": "yellow",
+     "LT-10": "yellow",
+     "LT-13": "yellow",
+     "LT-15": "yellow",
+     "LT-16": "yellow",
+     "LT-18": "yellow",
+     "LT-36": "yellow",
+     "LT-38": "yellow",
+     "LT-02": "yellow",
+     "LT-03": "yellow",
+     "LT-07": "yellow",
+     "LT-24": "yellow",
+     "LT-55": "yellow"
+    },
+    "only": true,
+    "n": 5
+   }
+  }
+ },
+ "LVA": {
+  "air": "ok",
+  "weather": "ok",
+  "level": "yellow",
+  "kind": "weather",
+  "text": "Yellow Fog Warning — Ventspils  (+35 kiti įspėjimai)",
+  "time": "2026-12-05T06:00:00+00:00",
+  "url": "https://meteoalarm.org?polygon=ef76104f-89c8-41d1-b00e-92f2e90aaa05,0,34,0",
+  "src": "MeteoAlarm",
+  "dateOnly": false,
+  "items": [
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Fog Warning — Ventspils",
+    "event": "Yellow Fog Warning",
+    "area": "Ventspils",
+    "severity": "Moderate",
+    "expires": "2026-12-06T02:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T06:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=ef76104f-89c8-41d1-b00e-92f2e90aaa05,0,34,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Fog Warning — Tukums municipality",
+    "event": "Yellow Fog Warning",
+    "area": "Tukums municipality",
+    "severity": "Moderate",
+    "expires": "2026-12-06T02:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T06:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=ef76104f-89c8-41d1-b00e-92f2e90aaa05,0,33,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Fog Warning — Talsi municipality",
+    "event": "Yellow Fog Warning",
+    "area": "Talsi municipality",
+    "severity": "Moderate",
+    "expires": "2026-12-06T02:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T06:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=ef76104f-89c8-41d1-b00e-92f2e90aaa05,0,32,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Fog Warning — Liepaja",
+    "event": "Yellow Fog Warning",
+    "area": "Liepaja",
+    "severity": "Moderate",
+    "expires": "2026-12-06T02:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T06:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=ef76104f-89c8-41d1-b00e-92f2e90aaa05,0,31,0",
+    "src": "MeteoAlarm",
+    "regions": [
+     "LV-LPX"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Fog Warning — Gulbene municipality",
+    "event": "Yellow Fog Warning",
+    "area": "Gulbene municipality",
+    "severity": "Moderate",
+    "expires": "2026-12-06T02:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T06:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=ef76104f-89c8-41d1-b00e-92f2e90aaa05,0,30,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Fog Warning — Valmiera municipality",
+    "event": "Yellow Fog Warning",
+    "area": "Valmiera municipality",
+    "severity": "Moderate",
+    "expires": "2026-12-06T02:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T06:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=ef76104f-89c8-41d1-b00e-92f2e90aaa05,0,29,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Fog Warning — Olaine municipality",
+    "event": "Yellow Fog Warning",
+    "area": "Olaine municipality",
+    "severity": "Moderate",
+    "expires": "2026-12-06T02:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T06:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=ef76104f-89c8-41d1-b00e-92f2e90aaa05,0,28,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Fog Warning — Aizkraukle municipality",
+    "event": "Yellow Fog Warning",
+    "area": "Aizkraukle municipality",
+    "severity": "Moderate",
+    "expires": "2026-12-06T02:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T06:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=ef76104f-89c8-41d1-b00e-92f2e90aaa05,0,27,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Fog Warning — Adazi municipality",
+    "event": "Yellow Fog Warning",
+    "area": "Adazi municipality",
+    "severity": "Moderate",
+    "expires": "2026-12-06T02:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T06:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=ef76104f-89c8-41d1-b00e-92f2e90aaa05,0,26,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Fog Warning — Limbazi municipality",
+    "event": "Yellow Fog Warning",
+    "area": "Limbazi municipality",
+    "severity": "Moderate",
+    "expires": "2026-12-06T02:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T06:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=ef76104f-89c8-41d1-b00e-92f2e90aaa05,0,25,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Fog Warning — Balvi municipality",
+    "event": "Yellow Fog Warning",
+    "area": "Balvi municipality",
+    "severity": "Moderate",
+    "expires": "2026-12-06T02:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T06:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=ef76104f-89c8-41d1-b00e-92f2e90aaa05,0,24,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Fog Warning — Augsdaugava municipality",
+    "event": "Yellow Fog Warning",
+    "area": "Augsdaugava municipality",
+    "severity": "Moderate",
+    "expires": "2026-12-06T02:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T06:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=ef76104f-89c8-41d1-b00e-92f2e90aaa05,0,23,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Fog Warning — Valka municipality",
+    "event": "Yellow Fog Warning",
+    "area": "Valka municipality",
+    "severity": "Moderate",
+    "expires": "2026-12-06T02:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T06:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=ef76104f-89c8-41d1-b00e-92f2e90aaa05,0,22,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Fog Warning — Marupe municipality",
+    "event": "Yellow Fog Warning",
+    "area": "Marupe municipality",
+    "severity": "Moderate",
+    "expires": "2026-12-06T02:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T06:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=ef76104f-89c8-41d1-b00e-92f2e90aaa05,0,21,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Fog Warning — Kuldiga municipality",
+    "event": "Yellow Fog Warning",
+    "area": "Kuldiga municipality",
+    "severity": "Moderate",
+    "expires": "2026-12-06T02:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T06:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=ef76104f-89c8-41d1-b00e-92f2e90aaa05,0,20,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   }
+  ],
+  "regions": {
+   "LV-LPX": "teal",
+   "LV-JEL": "teal",
+   "LV-JUR": "teal",
+   "LV-RIX": "teal"
+  },
+  "regionsOnly": false,
+  "layers": {
+   "weather": {
+    "regions": {
+     "LV-LPX": "yellow",
+     "LV-JEL": "yellow",
+     "LV-JUR": "yellow",
+     "LV-RIX": "yellow"
+    },
+    "only": false,
+    "n": 36
+   }
+  }
+ },
+ "EST": {
+  "air": "ok",
+  "weather": "ok",
+  "level": "yellow",
+  "kind": "weather",
+  "text": "Fog Level 1 — Põlva county  (+19 kiti įspėjimai)",
+  "time": "2026-12-05T10:00:00+00:00",
+  "url": "https://meteoalarm.org?polygon=2c749554-f69a-490c-9ebf-4beb7283655e,0,3,0",
+  "src": "MeteoAlarm",
+  "dateOnly": false,
+  "items": [
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Fog Level 1 — Põlva county",
+    "event": "Fog Level 1",
+    "area": "Põlva county",
+    "severity": "Moderate",
+    "expires": "2026-12-06T05:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T10:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=2c749554-f69a-490c-9ebf-4beb7283655e,0,3,0",
+    "src": "MeteoAlarm",
+    "regions": [
+     "EE-65"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Fog Level 1 — Valga county",
+    "event": "Fog Level 1",
+    "area": "Valga county",
+    "severity": "Moderate",
+    "expires": "2026-12-06T05:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T10:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=2c749554-f69a-490c-9ebf-4beb7283655e,0,2,0",
+    "src": "MeteoAlarm",
+    "regions": [
+     "EE-82"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Fog Level 1 — Võru county",
+    "event": "Fog Level 1",
+    "area": "Võru county",
+    "severity": "Moderate",
+    "expires": "2026-12-06T05:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T10:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=2c749554-f69a-490c-9ebf-4beb7283655e,0,1,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Fog Level 1 — Tartu county",
+    "event": "Fog Level 1",
+    "area": "Tartu county",
+    "severity": "Moderate",
+    "expires": "2026-12-06T05:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T10:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=2c749554-f69a-490c-9ebf-4beb7283655e,0,0,1",
+    "src": "MeteoAlarm",
+    "regions": [
+     "EE-78"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Fog Level 1 — Tartu county",
+    "event": "Fog Level 1",
+    "area": "Tartu county",
+    "severity": "Moderate",
+    "expires": "2026-12-06T05:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T10:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=2c749554-f69a-490c-9ebf-4beb7283655e,0,0,0",
+    "src": "MeteoAlarm",
+    "regions": [
+     "EE-78"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Fog Level 1 — Jõgeva county",
+    "event": "Fog Level 1",
+    "area": "Jõgeva county",
+    "severity": "Moderate",
+    "expires": "2026-12-06T01:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T11:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=629683af-6270-4ef7-a70c-ba87fae7c7c0,0,4,0",
+    "src": "MeteoAlarm",
+    "regions": [
+     "EE-49"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Fog Level 1 — Viljandi county",
+    "event": "Fog Level 1",
+    "area": "Viljandi county",
+    "severity": "Moderate",
+    "expires": "2026-12-06T01:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T11:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=629683af-6270-4ef7-a70c-ba87fae7c7c0,0,3,0",
+    "src": "MeteoAlarm",
+    "regions": [
+     "EE-84"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Fog Level 1 — Lääne-Viru county",
+    "event": "Fog Level 1",
+    "area": "Lääne-Viru county",
+    "severity": "Moderate",
+    "expires": "2026-12-06T01:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T11:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=629683af-6270-4ef7-a70c-ba87fae7c7c0,0,2,0",
+    "src": "MeteoAlarm",
+    "regions": [
+     "EE-59"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Fog Level 1 — Ida-Viru county",
+    "event": "Fog Level 1",
+    "area": "Ida-Viru county",
+    "severity": "Moderate",
+    "expires": "2026-12-06T01:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T11:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=629683af-6270-4ef7-a70c-ba87fae7c7c0,0,1,0",
+    "src": "MeteoAlarm",
+    "regions": [
+     "EE-44"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Fog Level 1 — Rapla county",
+    "event": "Fog Level 1",
+    "area": "Rapla county",
+    "severity": "Moderate",
+    "expires": "2026-12-05T22:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T10:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=7bf8f768-b772-43d4-85d5-ceb09b1215c0,0,3,0",
+    "src": "MeteoAlarm",
+    "regions": [
+     "EE-70"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Fog Level 1 — Pärnu county",
+    "event": "Fog Level 1",
+    "area": "Pärnu county",
+    "severity": "Moderate",
+    "expires": "2026-12-05T22:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T10:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=7bf8f768-b772-43d4-85d5-ceb09b1215c0,0,2,1",
+    "src": "MeteoAlarm",
+    "regions": [
+     "EE-67"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Fog Level 1 — Pärnu county",
+    "event": "Fog Level 1",
+    "area": "Pärnu county",
+    "severity": "Moderate",
+    "expires": "2026-12-05T22:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T10:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=7bf8f768-b772-43d4-85d5-ceb09b1215c0,0,2,0",
+    "src": "MeteoAlarm",
+    "regions": [
+     "EE-67"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Fog Level 1 — Lääne county",
+    "event": "Fog Level 1",
+    "area": "Lääne county",
+    "severity": "Moderate",
+    "expires": "2026-12-05T22:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T10:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=7bf8f768-b772-43d4-85d5-ceb09b1215c0,0,1,2",
+    "src": "MeteoAlarm",
+    "regions": [
+     "EE-57"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Fog Level 1 — Lääne county",
+    "event": "Fog Level 1",
+    "area": "Lääne county",
+    "severity": "Moderate",
+    "expires": "2026-12-05T22:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T10:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=7bf8f768-b772-43d4-85d5-ceb09b1215c0,0,1,1",
+    "src": "MeteoAlarm",
+    "regions": [
+     "EE-57"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Fog Level 1 — Lääne county",
+    "event": "Fog Level 1",
+    "area": "Lääne county",
+    "severity": "Moderate",
+    "expires": "2026-12-05T22:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T10:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=7bf8f768-b772-43d4-85d5-ceb09b1215c0,0,1,0",
+    "src": "MeteoAlarm",
+    "regions": [
+     "EE-57"
+    ]
+   }
+  ],
+  "regions": {
+   "EE-65": "teal",
+   "EE-82": "teal",
+   "EE-78": "teal",
+   "EE-49": "teal",
+   "EE-84": "teal",
+   "EE-59": "teal",
+   "EE-44": "teal",
+   "EE-70": "teal",
+   "EE-67": "teal",
+   "EE-57": "teal",
+   "EE-37": "teal"
+  },
+  "regionsOnly": false,
+  "layers": {
+   "weather": {
+    "regions": {
+     "EE-65": "yellow",
+     "EE-82": "yellow",
+     "EE-78": "yellow",
+     "EE-49": "yellow",
+     "EE-84": "yellow",
+     "EE-59": "yellow",
+     "EE-44": "yellow",
+     "EE-70": "yellow",
+     "EE-67": "yellow",
+     "EE-57": "yellow",
+     "EE-37": "yellow"
+    },
+    "only": false,
+    "n": 20
+   }
+  }
+ },
+ "FIN": {
+  "air": "none",
+  "weather": "ok",
+  "level": "none",
+  "text": "Oro pavojaus būsena nenustatyta. Viešo oro pavojaus šaltinio šiai šaliai neturime. Orų įspėjimų nėra.",
+  "time": "2026-12-05T18:10:27+00:00"
+ },
+ "POL": {
+  "air": "ok",
+  "weather": "ok",
+  "level": "yellow",
+  "kind": "weather",
+  "text": "Yellow snow-ice warning — Lubuskie Province Żarski County  (+243 kiti įspėjimai)",
+  "time": "2026-12-05T14:30:00+00:00",
+  "url": "https://meteoalarm.org?geocode=EMMA_ID:PL0811",
+  "src": "MeteoAlarm",
+  "dateOnly": false,
+  "items": [
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Lubuskie Province Żarski County",
+    "event": "Yellow snow-ice warning",
+    "area": "Lubuskie Province Żarski County",
+    "severity": "Moderate",
+    "expires": "2026-12-06T07:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T14:30:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL0811",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-LB"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Lubuskie Province Gorzów Wielkopolski County",
+    "event": "Yellow snow-ice warning",
+    "area": "Lubuskie Province Gorzów Wielkopolski County",
+    "severity": "Moderate",
+    "expires": "2026-12-06T07:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T14:30:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL0861",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-LB",
+     "PL-WP"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Lubuskie Province Sulęciński County",
+    "event": "Yellow snow-ice warning",
+    "area": "Lubuskie Province Sulęciński County",
+    "severity": "Moderate",
+    "expires": "2026-12-06T07:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T14:30:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL0807",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-LB"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Lubuskie Province Międzyrzecki County",
+    "event": "Yellow snow-ice warning",
+    "area": "Lubuskie Province Międzyrzecki County",
+    "severity": "Moderate",
+    "expires": "2026-12-06T07:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T14:30:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL0803",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-LB"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Lubuskie Province Świebodziński County",
+    "event": "Yellow snow-ice warning",
+    "area": "Lubuskie Province Świebodziński County",
+    "severity": "Moderate",
+    "expires": "2026-12-06T07:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T14:30:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL0808",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-LB"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Lubuskie Province Krośnieński County",
+    "event": "Yellow snow-ice warning",
+    "area": "Lubuskie Province Krośnieński County",
+    "severity": "Moderate",
+    "expires": "2026-12-06T07:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T14:30:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL0802",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-LB"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Lubuskie Province Słubicki County",
+    "event": "Yellow snow-ice warning",
+    "area": "Lubuskie Province Słubicki County",
+    "severity": "Moderate",
+    "expires": "2026-12-06T07:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T14:30:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL0805",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-LB"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Lubuskie Province Gorzowski County",
+    "event": "Yellow snow-ice warning",
+    "area": "Lubuskie Province Gorzowski County",
+    "severity": "Moderate",
+    "expires": "2026-12-06T07:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T14:30:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL0801",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-LB"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Wielkopolskie Province Konin County",
+    "event": "Yellow snow-ice warning",
+    "area": "Wielkopolskie Province Konin County",
+    "severity": "Moderate",
+    "expires": "2026-12-06T11:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T15:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL3062",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-WP"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Wielkopolskie Province Turecki County",
+    "event": "Yellow snow-ice warning",
+    "area": "Wielkopolskie Province Turecki County",
+    "severity": "Moderate",
+    "expires": "2026-12-06T11:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T15:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL3027",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-WP"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Wielkopolskie Province Kalisz County",
+    "event": "Yellow snow-ice warning",
+    "area": "Wielkopolskie Province Kalisz County",
+    "severity": "Moderate",
+    "expires": "2026-12-06T11:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T15:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL3061",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-WP"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Wielkopolskie Province Ostrowski County",
+    "event": "Yellow snow-ice warning",
+    "area": "Wielkopolskie Province Ostrowski County",
+    "severity": "Moderate",
+    "expires": "2026-12-06T11:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T15:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL3017",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-WP"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Wielkopolskie Province Ostrzeszowski County",
+    "event": "Yellow snow-ice warning",
+    "area": "Wielkopolskie Province Ostrzeszowski County",
+    "severity": "Moderate",
+    "expires": "2026-12-06T11:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T15:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL3018",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-WP"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Wielkopolskie Province Słupecki County",
+    "event": "Yellow snow-ice warning",
+    "area": "Wielkopolskie Province Słupecki County",
+    "severity": "Moderate",
+    "expires": "2026-12-06T11:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T15:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL3023",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-WP"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Wielkopolskie Province Koniński County",
+    "event": "Yellow snow-ice warning",
+    "area": "Wielkopolskie Province Koniński County",
+    "severity": "Moderate",
+    "expires": "2026-12-06T11:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-05T15:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL3010",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-WP"
+    ]
+   }
+  ],
+  "regions": {
+   "PL-LB": "teal",
+   "PL-WP": "teal",
+   "PL-WN": "teal",
+   "PL-SK": "teal",
+   "PL-SL": "teal",
+   "PL-LU": "teal",
+   "PL-PD": "teal",
+   "PL-PK": "teal",
+   "PL-OP": "teal",
+   "PL-MZ": "teal",
+   "PL-MA": "teal",
+   "PL-LD": "teal"
+  },
+  "regionsOnly": true,
+  "layers": {
+   "weather": {
+    "regions": {
+     "PL-LB": "yellow",
+     "PL-WP": "yellow",
+     "PL-WN": "yellow",
+     "PL-SK": "yellow",
+     "PL-SL": "yellow",
+     "PL-LU": "yellow",
+     "PL-PD": "yellow",
+     "PL-PK": "yellow",
+     "PL-OP": "yellow",
+     "PL-MZ": "yellow",
+     "PL-MA": "yellow",
+     "PL-LD": "yellow"
+    },
+    "only": true,
+    "n": 244
+   }
+  }
+ },
+ "KGD": {
+  "air": "none",
+  "weather": "ok",
+  "level": "none",
+  "text": "Oro pavojaus būsena nenustatyta: oficialūs Rusijos signalai skelbiami tik „Max“ programėlėje. Chrabrovo oro uostas be apribojimų, TASS / RIA pranešimų nėra. Orų įspėjimų nėra.",
+  "time": "2026-12-05T18:10:27+00:00"
+ },
+ "UKR": {
+  "level": "red",
+  "kind": "air",
+  "regions": {
+   "UA-12": "yellow",
+   "UA-63": "yellow",
+   "UA-74": "yellow",
+   "UA-59": "yellow",
+   "UA-09": "red",
+   "UA-23": "red",
+   "UA-43": "red",
+   "UA-14": "yellow"
+  },
+  "regionsOnly": true,
+  "items": [
+   {
+    "level": "red",
+    "kind": "air",
+    "event": "Oro pavojus visoje srityje",
+    "area": "Luhans'k, Zaporizhzhya, Crimea",
+    "regions": [
+     "UA-09",
+     "UA-23",
+     "UA-43"
+    ],
+    "time": "2026-12-05T18:10:27+00:00",
+    "src": "ukrainealarm.com",
+    "url": "https://map.ukrainealarm.com/"
+   },
+   {
+    "level": "yellow",
+    "kind": "air",
+    "event": "Pavojus dalyje srities (rajonuose / bendruomenėse)",
+    "area": "Dnipropetrovs'k: Покровська територіальна громада, Червоногригорівська територіальна громада, м. Марганець та Марганецька територіальна громада, м. Нікополь та Нікопольська територіальна громада; Donets'k: Бахмутський район, Волноваський район, Покровський район, Донецький район; Sumy: Сумський район; Kharkiv: Вовчанська територіальна громада, Липецька територіальна громада, Ізюмський район; Chernihiv: Чернігівський район, Корюківський район",
+    "regions": [
+     "UA-12",
+     "UA-14",
+     "UA-59",
+     "UA-63",
+     "UA-74"
+    ],
+    "time": "2026-12-05T18:10:27+00:00",
+    "src": "ukrainealarm.com",
+    "url": "https://map.ukrainealarm.com/"
+   }
+  ],
+  "text": "Oro pavojus: visoje srityje – 3, dalyje srities – 5 (iš 26).",
+  "time": "2026-12-05T18:10:27+00:00",
+  "src": "ukrainealarm.com",
+  "url": "https://map.ukrainealarm.com/",
+  "air": "ok"
+ },
+ "_meta": {
+  "checked": "2026-12-05T18:10:27+00:00",
+  "sources": {
+   "lt72": {
+    "ok": false,
+    "err": "HTTPError: HTTP Error 403: Forbidden",
+    "type": "air"
+   },
+   "lrt": {
+    "ok": true,
+    "n": 0,
+    "ms": 158,
+    "type": "air2"
+   },
+   "meteoalarm-lithuania": {
+    "ok": true,
+    "n": 5,
+    "ms": 576,
+    "type": "weather"
+   },
+   "lv-nbs": {
+    "ok": true,
+    "n": 0,
+    "ms": 1815,
+    "type": "air"
+   },
+   "lsm": {
+    "ok": true,
+    "n": 0,
+    "ms": 385,
+    "type": "air2"
+   },
+   "meteoalarm-latvia": {
+    "ok": true,
+    "n": 36,
+    "ms": 1016,
+    "type": "weather"
+   },
+   "kriis": {
+    "ok": true,
+    "n": 0,
+    "ms": 439,
+    "type": "air"
+   },
+   "meteoalarm-estonia": {
+    "ok": true,
+    "n": 20,
+    "ms": 704,
+    "type": "weather"
+   },
+   "meteoalarm-finland": {
+    "ok": true,
+    "n": 0,
+    "ms": 615,
+    "type": "weather"
+   },
+   "rcb": {
+    "ok": true,
+    "n": 0,
+    "ms": 412,
+    "type": "air"
+   },
+   "meteoalarm-poland": {
+    "ok": true,
+    "n": 244,
+    "ms": 1671,
+    "type": "weather"
+   },
+   "favt-kgd": {
+    "ok": true,
+    "n": 0,
+    "ms": 668,
+    "type": "air2",
+    "diag": {
+     "posts": 20,
+     "since": "2026-12-03T09:07+00:00",
+     "recent": [
+      "9685 '▫️ Аэропорт АРХАНГЕЛЬСК ( Талаги ) ✈️ ВВЕДЕНЫ временные ограничения на прием и выпуск возд'",
+      "9686 '⬜️ Аэропорт АРХАНГЕЛЬСК (Талаги) ✈️ СНЯТЫ ограничения на прием и выпуск воздушных судов. ✈'",
+      "9687 '▫️ Аэропорт КАЛУГА (Грабцево) ✈️ ВВЕДЕНЫ временные ограничения на прием и выпуск воздушных'",
+      "9688 '🟡 Аэропорты ВНУКОВО, ДОМОДЕДОВО принимают и отправляют рейсы по согласованию с соответству'",
+      "9689 '▫️ Аэропорт ВНУКОВО ✈️ ВВЕДЕНЫ временные ограничения на прием и выпуск воздушных судов. ✈️'",
+      "9690 '🟡 Аэропорт ВНУКОВО принимает и отправляет рейсы по согласованию с соответствующими органам'"
+     ],
+     "kgd": []
+    }
+   },
+   "ru-news-kgd": {
+    "ok": true,
+    "n": 0,
+    "ms": 2385,
+    "type": "air2"
+   },
+   "rosgidromet-kgd": {
+    "ok": true,
+    "n": 0,
+    "ms": 1300,
+    "type": "weather"
+   },
+   "ukrainealarm.com": {
+    "ok": true,
+    "n": 8,
+    "of": 26,
+    "ms": 133
+   }
+  }
+ }
+}
