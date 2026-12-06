@@ -239,6 +239,7 @@ const DEMOS = [
    SVG lieka tik pavojų sluoksniui (≤5 kontūrai), todėl judėjimas lengvas. */
 const svg = d3.select("#map");
 const cv = document.getElementById("base"), ctx = cv.getContext("2d");
+const TV = !!window.TV_MODE;          // tv.html: be valdiklių, didelės kortelės, LRT Radijas
 const W = () => innerWidth, H = () => innerHeight;
 // plati išdėstymo schema (kortelės dešinėje) tik gulsčiam ekranui; telefonui „desktop“ režime – kaip mobiliam
 const isWide = () => W()>=900 && W()>H();
@@ -294,7 +295,7 @@ const SEA=[["BALTIJOS  JŪRA",[19.3,56.2],0],["RYGOS ĮL.",[23.4,57.6],0],["SUOM
 const LBL={UKR:[31.2,49.3],LTU:[24.1,55.55],LVA:[26.4,56.55],EST:[25.9,58.75],FIN:[26.5,64],POL:[20.2,52.6],BLR:[28,53.6],RUS:[31.5,57.2],KGD:[21.4,54.42]};
 function build(){
   const pad = Math.min(W(),H())*.04;
-  const bottom = isWide() ? 30 : 170, right = isWide() ? 340 : 0;
+  const bottom = isWide() ? 30 : 170, right = TV ? W()*.33 : isWide() ? 340 : 0;
   proj.fitExtent([[pad,60],[W()-pad-right,H()-bottom]],fitTo);
   const P2 = g=>new Path2D(path(g)||"");
   P = {
@@ -436,7 +437,7 @@ function V(id){
 }
 function renderCards(){
   const box=document.getElementById("cards");
-  const list=COUNTRIES.filter(c=>!c.hidden).sort((a,b)=>ORDER[V(a.id).level]-ORDER[V(b.id).level]);
+  const list=COUNTRIES.filter(c=>!c.hidden).sort((a,b)=>(TV?(b.id==="LTU")-(a.id==="LTU"):0)||ORDER[V(a.id).level]-ORDER[V(b.id).level]);
   box.innerHTML=list.map(c=>{const s=V(c.id);
     const t=!s.time?"—":s.dateOnly?new Date(s.time).toLocaleDateString("lt-LT",{month:"2-digit",day:"2-digit"})+" (laikas nenurodytas)"
       :new Date(s.time).toLocaleTimeString("lt-LT",{hour:"2-digit",minute:"2-digit"});
@@ -446,7 +447,7 @@ function renderCards(){
       <div class="st">${wl?AW_TXT[AW(s)]:(s.kind&&s.kind!=="air"&&LEVEL_ALT[s.level])||LEVEL_TXT[s.level]}</div>${s.kind?`<div class="kd">${KIND[s.kind]||KIND.other}</div>`:""}
       <div class="ds">${esc(s.text)}</div>
       <div class="mt"><span>${safeUrl(s.url)?`<a href="${esc(s.url)}" target="_blank" rel="noopener" style="color:inherit">${esc(s.src||c.src)}</a>`:esc(s.src||c.src)}</span><span>${esc(t)}</span></div></div>`;}).join("");
-  box.querySelectorAll(".card").forEach(el=>el.onclick=()=>select(el.dataset.id,true));
+  if(!TV) box.querySelectorAll(".card").forEach(el=>el.onclick=()=>select(el.dataset.id,true));
 }
 function select(id,fromCard){
   selected = selected===id?null:id; renderAlerts(); renderDetail();
@@ -840,7 +841,7 @@ function limitZoom(){ const [[x0,y0],[x1,y1]]=path.bounds(land);
 svg.call(zoom).on("dblclick.zoom",null);
 addEventListener("resize",()=>{clearTimeout(window._r);window._r=setTimeout(()=>{draw();svg.call(zoom.transform,d3.zoomIdentity);renderBase(d3.zoomIdentity);},150)});
 setLayer(LAYER); bellLabel(); loadHistory(); setInterval(loadHistory,5*60e3); setInterval(drawBars,60e3);
-draw(); svg.call(zoom.transform,d3.zoomIdentity); renderBase(d3.zoomIdentity); poll(); setInterval(poll,60000);
+draw(); svg.call(zoom.transform,d3.zoomIdentity); renderBase(d3.zoomIdentity); poll(); setInterval(poll,TV?20000:60000);
 </script>
 </body>
 </html>

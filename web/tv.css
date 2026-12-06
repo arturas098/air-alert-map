@@ -1,0 +1,42 @@
+/* ---------- TV režimas (tv.html): 1920×1080, valdoma pultu ---------- */
+/* dydžiai vw vienetais – TV naršyklės dažnai rodo 960×540 CSS px su DPR 2 */
+#demo,.tools,#tl,#settings,#detail,#flash{display:none!important}
+.top{padding:1.1vw 1.4vw .8vw}
+.top h1{font-size:1.25vw}
+.top .sub{font-size:.95vw}
+.top .chip{font-size:.85vw;padding:.4vw .8vw}
+.legend{top:5.2vw;left:1.4vw;font-size:.8vw;gap:.35vw;padding:.6vw .8vw}
+.legend i{width:1.3vw;height:.7vw}
+@media all{
+  .cards{left:auto!important;top:4.4vw!important;right:0;bottom:0;width:33vw!important;display:grid!important;
+    grid-template-columns:1fr 1fr;align-content:start;overflow:hidden!important;background:none!important;padding:.6vw 1.2vw 1.2vw!important;gap:.6vw}
+  .card{border-radius:1vw;padding:.7vw .8vw;transform:none!important;min-width:0}
+  .card[data-id="LTU"]{grid-column:1/-1}
+}
+.card .cc{font-size:.7vw}
+.card .nm{font-size:.85vw;letter-spacing:.14em}
+.card .st{font-size:1vw;margin-top:.3vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card .kd{font-size:.62vw;margin-top:.3vw}
+.card .ds{font-size:.75vw;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .mt{font-size:.65vw;margin-top:.35vw}
+.card .mt span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* Lietuva – didelė */
+.card[data-id="LTU"]{padding:1vw 1.3vw;border-width:3px}
+.card[data-id="LTU"] .cc{font-size:1.2vw}
+.card[data-id="LTU"] .nm{font-size:1.9vw}
+.card[data-id="LTU"] .st{font-size:2.7vw;margin-top:.4vw;white-space:normal}
+.card[data-id="LTU"] .kd{font-size:1vw;margin-top:.5vw}
+.card[data-id="LTU"] .ds{font-size:1.3vw;line-height:1.35;-webkit-line-clamp:4;margin-top:.4vw}
+.card[data-id="LTU"] .mt{font-size:1vw;margin-top:.7vw}
+/* radijas */
+#radio-ind{position:fixed;left:1.4vw;bottom:1.2vw;z-index:40;font-size:1vw;letter-spacing:.06em;color:var(--ink2);
+  background:rgba(10,10,11,.75);border:1px solid var(--ink3);border-radius:999px;padding:.45vw 1vw}
+#radio-ind b{color:var(--ink);font-weight:600}
+#radio-ind.ok b{color:#3ddc84}
+#radio-ind.wait b{color:#ff9f0a}
+#radio-go{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:50;display:none;
+  font:inherit;font-size:2.4vw;font-weight:700;letter-spacing:.04em;color:var(--bg);background:var(--ink);
+  border:.3vw solid var(--teal);border-radius:1.4vw;padding:1.6vw 2.8vw;cursor:pointer;box-shadow:0 0 4vw rgba(34,211,197,.55)}
+#radio-go.show{display:block}
+#radio-go:focus{outline:.35vw solid var(--yellow);outline-offset:.4vw}
+#radio-v{position:fixed;left:0;top:0;width:2px;height:2px;opacity:0;pointer-events:none}

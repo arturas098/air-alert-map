@@ -28,6 +28,19 @@ tools/build_map.sh      ← perkuria map.topo.json iš Natural Earth
 docs/                   ← šaltiniai, architektūra, ekrano nuotraukos
 ```
 
+## TV puslapis (`tv.html`)
+`https://arturas098.github.io/air-alert-map/tv.html` – tas pats žemėlapis 1920×1080 TV ekranui (Android TV / Home Assistant):
+be mygtukų ir Demo, duomenys kas 20 s, didelė Lietuvos kortelė, fone LRT Radijas (HLS, silpniausias variantas, tik garsas).
+Jei naršyklė neleidžia groti automatiškai, rodomas mygtukas – užtenka vieno pulto **OK**. Srautui nutrūkus jungiamasi iš naujo kas 10 s.
+Ekranas laikomas įjungtas (Wake Lock API).
+
+| Parametras | Reikšmė |
+|---|---|
+| `?vol=0.6` | garsumas 0–1 (numatyta 1) |
+| `?radio=0` | be radijo |
+
+Kodas: `web/tv.css`, `web/tv.js` (+ `vendor/hls.light.min.js`), surenkama `tools/build.py`.
+
 ## Build
 ```bash
 python3 tools/build.py        # → index.html
