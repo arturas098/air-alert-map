@@ -34,11 +34,6 @@
 #radio-ind b{color:var(--ink);font-weight:600}
 #radio-ind.ok b{color:#3ddc84}
 #radio-ind.wait b{color:#ff9f0a}
-#radio-go{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:50;display:none;
-  font:inherit;font-size:2.4vw;font-weight:700;letter-spacing:.04em;color:var(--bg);background:var(--ink);
-  border:.3vw solid var(--teal);border-radius:1.4vw;padding:1.6vw 2.8vw;cursor:pointer;box-shadow:0 0 4vw rgba(34,211,197,.55)}
-#radio-go.show{display:block}
-#radio-go:focus{outline:.35vw solid var(--yellow);outline-offset:.4vw}
 #radio-v{position:fixed;left:0;top:0;width:2px;height:2px;opacity:0;pointer-events:none}
 /* detalių langas – didesnis TV ekrane */
 #detail{left:1.4vw;width:30vw;max-height:calc(100vh - 14vw);border-radius:1.2vw;padding:1.2vw 1.3vw 1vw}
@@ -54,3 +49,6 @@
 #detail .src{font-size:.85vw}
 /* pulto fokusas */
 .card:focus{outline:.25vw solid var(--yellow);outline-offset:.2vw}
+/* TV naršyklių GPU dažnai klaidingai piešia blur / didelius šešėlius (šviesūs stačiakampiai) – išjungiam */
+*,*::before,*::after{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.card,#detail,.legend,.top .chip,#radio-ind{box-shadow:none!important}

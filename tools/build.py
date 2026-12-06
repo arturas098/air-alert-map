@@ -15,7 +15,6 @@ tv = s.replace("<title>Oro pavojus · Baltija</title>", "<title>Oro pavojus · T
 tv = tv.replace("</head>", "<script>window.TV_MODE=1</script>\n<style>" + (R/"web/tv.css").read_text(encoding="utf-8") + "</style>\n</head>", 1)
 tv = tv.replace("</body>", '<video id="radio-v" playsinline preload="none"></video>\n'
                 '<div id="radio-ind" class="wait">📻 LRT Radijas · <b>jungiasi</b></div>\n'
-                '<button id="radio-go" type="button">▶ Paspausk OK – įjungti LRT Radiją</button>\n'
                 "<script>" + (R/"vendor/hls.light.min.js").read_text(encoding="utf-8") + "</script>\n"
                 "<script>" + (R/"web/tv.js").read_text(encoding="utf-8") + "</script>\n</body>", 1)
 (R/"tv.html").write_text(tv, encoding="utf-8")
