@@ -1,0 +1,691 @@
+{
+ "LTU": {
+  "air": "down",
+  "weather": "ok",
+  "level": "yellow",
+  "kind": "weather",
+  "text": "Dangerous fog — Šiauliai county  (+4 kiti įspėjimai) · Oro pavojaus būsena nenustatyta.",
+  "time": "2026-12-06T22:00:00+00:00",
+  "url": "https://meteoalarm.org?geocode=EMMA_ID:LT006",
+  "src": "MeteoAlarm",
+  "dateOnly": false,
+  "items": [
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Dangerous fog — Šiauliai county",
+    "event": "Dangerous fog",
+    "area": "Šiauliai county",
+    "severity": "Moderate",
+    "expires": "2026-12-07T07:59:59+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-06T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:LT006",
+    "src": "MeteoAlarm",
+    "regions": [
+     "LT-01",
+     "LT-11",
+     "LT-19",
+     "LT-30",
+     "LT-37",
+     "LT-43",
+     "LT-44"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Dangerous fog — Telšiai county",
+    "event": "Dangerous fog",
+    "area": "Telšiai county",
+    "severity": "Moderate",
+    "expires": "2026-12-07T07:59:59+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-06T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:LT008",
+    "src": "MeteoAlarm",
+    "regions": [
+     "LT-26",
+     "LT-35",
+     "LT-39",
+     "LT-51"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Dangerous fog — Tauragė county",
+    "event": "Dangerous fog",
+    "area": "Tauragė county",
+    "severity": "Moderate",
+    "expires": "2026-12-07T07:59:59+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-06T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:LT007",
+    "src": "MeteoAlarm",
+    "regions": [
+     "LT-12",
+     "LT-29",
+     "LT-45",
+     "LT-50"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Dangerous fog — Klaipėda county",
+    "event": "Dangerous fog",
+    "area": "Klaipėda county",
+    "severity": "Moderate",
+    "expires": "2026-12-07T07:59:59+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-06T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:LT003",
+    "src": "MeteoAlarm",
+    "regions": [
+     "LT-20",
+     "LT-21",
+     "LT-22",
+     "LT-28",
+     "LT-31",
+     "LT-46",
+     "LT-48"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Dangerous fog — Kaunas county",
+    "event": "Dangerous fog",
+    "area": "Kaunas county",
+    "severity": "Moderate",
+    "expires": "2026-12-07T07:59:59+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-06T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:LT002",
+    "src": "MeteoAlarm",
+    "regions": [
+     "LT-05",
+     "LT-10",
+     "LT-13",
+     "LT-15",
+     "LT-16",
+     "LT-18",
+     "LT-36",
+     "LT-38"
+    ]
+   }
+  ],
+  "regions": {
+   "LT-01": "teal",
+   "LT-11": "teal",
+   "LT-19": "teal",
+   "LT-30": "teal",
+   "LT-37": "teal",
+   "LT-43": "teal",
+   "LT-44": "teal",
+   "LT-26": "teal",
+   "LT-35": "teal",
+   "LT-39": "teal",
+   "LT-51": "teal",
+   "LT-12": "teal",
+   "LT-29": "teal",
+   "LT-45": "teal",
+   "LT-50": "teal",
+   "LT-20": "teal",
+   "LT-21": "teal",
+   "LT-22": "teal",
+   "LT-28": "teal",
+   "LT-31": "teal",
+   "LT-46": "teal",
+   "LT-48": "teal",
+   "LT-05": "teal",
+   "LT-10": "teal",
+   "LT-13": "teal",
+   "LT-15": "teal",
+   "LT-16": "teal",
+   "LT-18": "teal",
+   "LT-36": "teal",
+   "LT-38": "teal"
+  },
+  "regionsOnly": true,
+  "layers": {
+   "weather": {
+    "regions": {
+     "LT-01": "yellow",
+     "LT-11": "yellow",
+     "LT-19": "yellow",
+     "LT-30": "yellow",
+     "LT-37": "yellow",
+     "LT-43": "yellow",
+     "LT-44": "yellow",
+     "LT-26": "yellow",
+     "LT-35": "yellow",
+     "LT-39": "yellow",
+     "LT-51": "yellow",
+     "LT-12": "yellow",
+     "LT-29": "yellow",
+     "LT-45": "yellow",
+     "LT-50": "yellow",
+     "LT-20": "yellow",
+     "LT-21": "yellow",
+     "LT-22": "yellow",
+     "LT-28": "yellow",
+     "LT-31": "yellow",
+     "LT-46": "yellow",
+     "LT-48": "yellow",
+     "LT-05": "yellow",
+     "LT-10": "yellow",
+     "LT-13": "yellow",
+     "LT-15": "yellow",
+     "LT-16": "yellow",
+     "LT-18": "yellow",
+     "LT-36": "yellow",
+     "LT-38": "yellow"
+    },
+    "only": true,
+    "n": 5
+   }
+  }
+ },
+ "LVA": {
+  "air": "ok",
+  "weather": "ok",
+  "level": "white",
+  "text": "Aktyvių perspėjimų nėra.",
+  "time": "2026-12-06T17:58:08+00:00"
+ },
+ "EST": {
+  "air": "ok",
+  "weather": "ok",
+  "level": "white",
+  "text": "Aktyvių perspėjimų nėra.",
+  "time": "2026-12-06T17:58:08+00:00"
+ },
+ "FIN": {
+  "air": "none",
+  "weather": "ok",
+  "level": "none",
+  "text": "Oro pavojaus būsena nenustatyta. Viešo oro pavojaus šaltinio šiai šaliai neturime. Orų įspėjimų nėra.",
+  "time": "2026-12-06T17:58:08+00:00"
+ },
+ "POL": {
+  "air": "ok",
+  "weather": "ok",
+  "level": "yellow",
+  "kind": "weather",
+  "text": "Yellow snow-ice warning — Mazowieckie Province Siedlce County  (+358 kiti įspėjimai)",
+  "time": "2026-12-06T13:28:41+00:00",
+  "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1464",
+  "src": "MeteoAlarm",
+  "dateOnly": false,
+  "items": [
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Mazowieckie Province Siedlce County",
+    "event": "Yellow snow-ice warning",
+    "area": "Mazowieckie Province Siedlce County",
+    "severity": "Moderate",
+    "expires": "2026-12-07T14:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-06T13:28:41+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1464",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-MZ"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Mazowieckie Province Wołomiński County",
+    "event": "Yellow snow-ice warning",
+    "area": "Mazowieckie Province Wołomiński County",
+    "severity": "Moderate",
+    "expires": "2026-12-07T14:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-06T13:28:41+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1434",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-MZ"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Mazowieckie Province Warszawa County",
+    "event": "Yellow snow-ice warning",
+    "area": "Mazowieckie Province Warszawa County",
+    "severity": "Moderate",
+    "expires": "2026-12-07T14:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-06T13:28:41+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1465",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-MZ"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Mazowieckie Province Żyrardowski County",
+    "event": "Yellow snow-ice warning",
+    "area": "Mazowieckie Province Żyrardowski County",
+    "severity": "Moderate",
+    "expires": "2026-12-07T14:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-06T13:28:41+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1438",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-MZ"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Mazowieckie Province Warszawski zachodni County",
+    "event": "Yellow snow-ice warning",
+    "area": "Mazowieckie Province Warszawski zachodni County",
+    "severity": "Moderate",
+    "expires": "2026-12-07T14:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-06T13:28:41+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1432",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-MZ"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Mazowieckie Province Węgrowski County",
+    "event": "Yellow snow-ice warning",
+    "area": "Mazowieckie Province Węgrowski County",
+    "severity": "Moderate",
+    "expires": "2026-12-07T14:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-06T13:28:41+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1433",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-MZ"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Mazowieckie Province Sochaczewski County",
+    "event": "Yellow snow-ice warning",
+    "area": "Mazowieckie Province Sochaczewski County",
+    "severity": "Moderate",
+    "expires": "2026-12-07T14:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-06T13:28:41+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1428",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-MZ"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Mazowieckie Province Pruszkowski County",
+    "event": "Yellow snow-ice warning",
+    "area": "Mazowieckie Province Pruszkowski County",
+    "severity": "Moderate",
+    "expires": "2026-12-07T14:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-06T13:28:41+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1421",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-MZ"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Mazowieckie Province Sokołowski County",
+    "event": "Yellow snow-ice warning",
+    "area": "Mazowieckie Province Sokołowski County",
+    "severity": "Moderate",
+    "expires": "2026-12-07T14:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-06T13:28:41+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1429",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-MZ"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Mazowieckie Province Nowodworski County",
+    "event": "Yellow snow-ice warning",
+    "area": "Mazowieckie Province Nowodworski County",
+    "severity": "Moderate",
+    "expires": "2026-12-07T14:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-06T13:28:41+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1414",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-MZ"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Mazowieckie Province Legionowski County",
+    "event": "Yellow snow-ice warning",
+    "area": "Mazowieckie Province Legionowski County",
+    "severity": "Moderate",
+    "expires": "2026-12-07T14:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-06T13:28:41+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1408",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-MZ"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Mazowieckie Province Otwocki County",
+    "event": "Yellow snow-ice warning",
+    "area": "Mazowieckie Province Otwocki County",
+    "severity": "Moderate",
+    "expires": "2026-12-07T14:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-06T13:28:41+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1417",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-MZ"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Mazowieckie Province Siedlecki County",
+    "event": "Yellow snow-ice warning",
+    "area": "Mazowieckie Province Siedlecki County",
+    "severity": "Moderate",
+    "expires": "2026-12-07T14:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-06T13:28:41+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1426",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-MZ"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Mazowieckie Province Piaseczyński County",
+    "event": "Yellow snow-ice warning",
+    "area": "Mazowieckie Province Piaseczyński County",
+    "severity": "Moderate",
+    "expires": "2026-12-07T14:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-06T13:28:41+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1418",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-MZ"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Mazowieckie Province Miński County",
+    "event": "Yellow snow-ice warning",
+    "area": "Mazowieckie Province Miński County",
+    "severity": "Moderate",
+    "expires": "2026-12-07T14:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-06T13:28:41+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1412",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-MZ"
+    ]
+   }
+  ],
+  "regions": {
+   "PL-MZ": "teal",
+   "PL-LD": "teal",
+   "PL-WP": "teal",
+   "PL-WN": "teal",
+   "PL-PD": "teal",
+   "PL-SK": "teal",
+   "PL-SL": "teal",
+   "PL-LU": "teal",
+   "PL-PK": "teal",
+   "PL-MA": "teal",
+   "PL-OP": "teal",
+   "PL-LB": "teal",
+   "PL-DS": "teal"
+  },
+  "regionsOnly": true,
+  "layers": {
+   "weather": {
+    "regions": {
+     "PL-MZ": "yellow",
+     "PL-LD": "yellow",
+     "PL-WP": "yellow",
+     "PL-WN": "yellow",
+     "PL-PD": "yellow",
+     "PL-SK": "yellow",
+     "PL-SL": "yellow",
+     "PL-LU": "yellow",
+     "PL-PK": "yellow",
+     "PL-MA": "yellow",
+     "PL-OP": "yellow",
+     "PL-LB": "yellow",
+     "PL-DS": "yellow"
+    },
+    "only": true,
+    "n": 359
+   }
+  }
+ },
+ "KGD": {
+  "air": "none",
+  "weather": "ok",
+  "level": "none",
+  "text": "Oro pavojaus būsena nenustatyta: oficialūs Rusijos signalai skelbiami tik „Max“ programėlėje. Chrabrovo oro uostas be apribojimų, TASS / RIA pranešimų nėra. Orų įspėjimų nėra.",
+  "time": "2026-12-06T17:58:08+00:00"
+ },
+ "UKR": {
+  "level": "red",
+  "kind": "air",
+  "regions": {
+   "UA-74": "yellow",
+   "UA-09": "red",
+   "UA-35": "yellow",
+   "UA-32": "yellow",
+   "UA-30": "yellow",
+   "UA-23": "red",
+   "UA-18": "yellow",
+   "UA-53": "yellow",
+   "UA-43": "red",
+   "UA-12": "yellow",
+   "UA-14": "yellow",
+   "UA-63": "yellow"
+  },
+  "regionsOnly": true,
+  "items": [
+   {
+    "level": "red",
+    "kind": "air",
+    "event": "Oro pavojus visoje srityje",
+    "area": "Luhans'k, Zaporizhzhya, Crimea",
+    "regions": [
+     "UA-09",
+     "UA-23",
+     "UA-43"
+    ],
+    "time": "2026-12-06T17:58:08+00:00",
+    "src": "ukrainealarm.com",
+    "url": "https://map.ukrainealarm.com/"
+   },
+   {
+    "level": "yellow",
+    "kind": "air",
+    "event": "Pavojus dalyje srities (rajonuose / bendruomenėse)",
+    "area": "Dnipropetrovs'k: Покровська територіальна громада, Червоногригорівська територіальна громада, м. Марганець та Марганецька територіальна громада, Криворізький район; Donets'k: Волноваський район, Покровський район, Кальміуський район, Маріупольський район; Zhytomyr: Коростенський район, Житомирський район; Kiev City; Kiev: Вишгородський район, Броварський район, Бориспільський район, Бучанський район; Kirovohrad: Олександрійський район; Poltava: Полтавський район, Миргородський район, Кременчуцький район, Лубенський район; Kharkiv: Вовчанська територіальна громада, Липецька територіальна громада, Лозівський район, Красноградський район; Chernihiv: Новгород-Сіверський район, Корюківський район, Чернігівський район, Ніжинський район",
+    "regions": [
+     "UA-12",
+     "UA-14",
+     "UA-18",
+     "UA-30",
+     "UA-32",
+     "UA-35",
+     "UA-53",
+     "UA-63",
+     "UA-74"
+    ],
+    "time": "2026-12-06T17:58:08+00:00",
+    "src": "ukrainealarm.com",
+    "url": "https://map.ukrainealarm.com/"
+   }
+  ],
+  "text": "Oro pavojus: visoje srityje – 3, dalyje srities – 9 (iš 26).",
+  "time": "2026-12-06T17:58:08+00:00",
+  "src": "ukrainealarm.com",
+  "url": "https://map.ukrainealarm.com/",
+  "air": "ok"
+ },
+ "_meta": {
+  "checked": "2026-12-06T17:58:08+00:00",
+  "sources": {
+   "lt72": {
+    "ok": false,
+    "err": "HTTPError: HTTP Error 403: Forbidden",
+    "type": "air"
+   },
+   "lrt": {
+    "ok": true,
+    "n": 0,
+    "ms": 151,
+    "type": "air2"
+   },
+   "meteoalarm-lithuania": {
+    "ok": true,
+    "n": 5,
+    "ms": 415,
+    "type": "weather"
+   },
+   "lv-nbs": {
+    "ok": true,
+    "n": 0,
+    "ms": 1475,
+    "type": "air"
+   },
+   "lsm": {
+    "ok": true,
+    "n": 0,
+    "ms": 290,
+    "type": "air2"
+   },
+   "meteoalarm-latvia": {
+    "ok": true,
+    "n": 0,
+    "ms": 1124,
+    "type": "weather"
+   },
+   "kriis": {
+    "ok": true,
+    "n": 0,
+    "ms": 459,
+    "type": "air"
+   },
+   "meteoalarm-estonia": {
+    "ok": true,
+    "n": 0,
+    "ms": 692,
+    "type": "weather"
+   },
+   "meteoalarm-finland": {
+    "ok": true,
+    "n": 0,
+    "ms": 618,
+    "type": "weather"
+   },
+   "rcb": {
+    "ok": true,
+    "n": 0,
+    "ms": 408,
+    "type": "air"
+   },
+   "meteoalarm-poland": {
+    "ok": true,
+    "n": 359,
+    "ms": 2883,
+    "type": "weather"
+   },
+   "favt-kgd": {
+    "ok": true,
+    "n": 0,
+    "ms": 627,
+    "type": "air2",
+    "diag": {
+     "posts": 20,
+     "since": "2026-12-04T00:22+00:00",
+     "recent": [
+      "9695 '▫️ Аэропорт ТАМБОВ (Донское) ✈️ ВВЕДЕНЫ временные ограничения на прием и выпуск воздушных '"
+     ],
+     "kgd": []
+    }
+   },
+   "ru-news-kgd": {
+    "ok": true,
+    "n": 0,
+    "ms": 2133,
+    "type": "air2"
+   },
+   "rosgidromet-kgd": {
+    "ok": true,
+    "n": 0,
+    "ms": 1291,
+    "type": "weather"
+   },
+   "ukrainealarm.com": {
+    "ok": true,
+    "n": 12,
+    "of": 26,
+    "ms": 372
+   }
+  }
+ }
+}
