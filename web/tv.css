@@ -1,6 +1,6 @@
 /* ---------- TV režimas (tv.html): 1920×1080, valdoma pultu ---------- */
 /* dydžiai vw vienetais – TV naršyklės dažnai rodo 960×540 CSS px su DPR 2 */
-#demo,.tools,#tl,#settings,#detail,#flash{display:none!important}
+#demo,.tools,#tl,#settings,#flash{display:none!important}
 .top{padding:1.1vw 1.4vw .8vw}
 .top h1{font-size:1.25vw}
 .top .sub{font-size:.95vw}
@@ -40,3 +40,17 @@
 #radio-go.show{display:block}
 #radio-go:focus{outline:.35vw solid var(--yellow);outline-offset:.4vw}
 #radio-v{position:fixed;left:0;top:0;width:2px;height:2px;opacity:0;pointer-events:none}
+/* detalių langas – didesnis TV ekrane */
+#detail{left:1.4vw;width:30vw;max-height:calc(100vh - 14vw);border-radius:1.2vw;padding:1.2vw 1.3vw 1vw}
+#detail .x{font-size:1.6vw;right:.8vw;top:.5vw}
+#detail h2{font-size:1.3vw}
+#detail .st{font-size:1.8vw;margin-top:.6vw}
+#detail .kd{font-size:.8vw}
+#detail .sec{font-size:.75vw;margin-top:1vw;padding-top:.7vw}
+#detail .it{margin-top:.6vw;padding:.6vw .8vw;border-radius:.7vw}
+#detail .it b{font-size:1vw}
+#detail .it span{font-size:.9vw}
+#detail .it i{font-size:.75vw}
+#detail .src{font-size:.85vw}
+/* pulto fokusas */
+.card:focus{outline:.25vw solid var(--yellow);outline-offset:.2vw}

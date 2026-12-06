@@ -446,12 +446,12 @@ function renderCards(){
     const t=!s.time?"—":s.dateOnly?new Date(s.time).toLocaleDateString("lt-LT",{month:"2-digit",day:"2-digit"})+" (laikas nenurodytas)"
       :new Date(s.time).toLocaleTimeString("lt-LT",{hour:"2-digit",minute:"2-digit"});
     const wl = LAYER==="weather" && !isAir(s) && (s.level==="red"||s.level==="yellow");
-    return `<div class="card${selected===c.id?" sel":""}" data-l="${wl?AW(s):s.level}" data-k="${wl?"":(s.kind||"")}" data-id="${c.id}">
+    return `<div class="card${selected===c.id?" sel":""}" tabindex="0" data-l="${wl?AW(s):s.level}" data-k="${wl?"":(s.kind||"")}" data-id="${c.id}">
       <div class="row"><span class="cc">${c.cc}</span><span class="nm">${c.nm}</span></div>
       <div class="st">${wl?AW_TXT[AW(s)]:(s.kind&&s.kind!=="air"&&LEVEL_ALT[s.level])||LEVEL_TXT[s.level]}</div>${s.kind?`<div class="kd">${KIND[s.kind]||KIND.other}</div>`:""}
       <div class="ds">${esc(s.text)}</div>
       <div class="mt"><span>${safeUrl(s.url)?`<a href="${esc(s.url)}" target="_blank" rel="noopener" style="color:inherit">${esc(s.src||c.src)}</a>`:esc(s.src||c.src)}</span><span>${esc(t)}</span></div></div>`;}).join("");
-  if(!TV) box.querySelectorAll(".card").forEach(el=>el.onclick=()=>select(el.dataset.id,true));
+  box.querySelectorAll(".card").forEach(el=>el.onclick=()=>select(el.dataset.id,true));
 }
 function select(id,fromCard){
   selected = selected===id?null:id; renderAlerts(); renderDetail();

@@ -67,3 +67,36 @@ addEventListener("pointerdown",unlock);
 
 start();
 })();
+/* ---------- pultas: rodyklės tarp kortelių, OK – priartinti / atitolinti, Atgal – atitolinti ---------- */
+(()=>{
+const box=document.getElementById("cards"); let fid=null;
+const cards=()=>[...box.querySelectorAll(".card")];
+box.addEventListener("focusin",e=>{ const c=e.target.closest(".card"); if(c) fid=c.dataset.id; });
+// kortelės perpiešiamos kas 20 s – grąžinam fokusą
+new MutationObserver(()=>{ if(fid && (!document.activeElement || document.activeElement===document.body)){
+  const c=box.querySelector(`.card[data-id="${fid}"]`); c&&c.focus({preventScroll:true}); } }).observe(box,{childList:true});
+addEventListener("keydown",e=>{
+  if(e.defaultPrevented) return;
+  const go=document.getElementById("radio-go"); if(go && go.classList.contains("show")) return;   // radijas laukia OK
+  const L=cards(); if(!L.length) return;
+  const cur=document.activeElement&&document.activeElement.closest?document.activeElement.closest(".card"):null;
+  const i=cur?L.indexOf(cur):-1;
+  const k=e.key, kc=e.keyCode;
+  if(/^Arrow/.test(k)){
+    e.preventDefault();
+    if(i<0){ L[0].focus(); return; }
+    // tinklelis: LT per visą plotį, kitos – 2 stulpeliai
+    let j=i;
+    if(k==="ArrowDown") j = i===0?1:Math.min(L.length-1,i+2);
+    if(k==="ArrowUp")   j = i<=2?0:i-2;
+    if(k==="ArrowRight") j = i===0?1:(i%2===1&&i+1<L.length?i+1:i);
+    if(k==="ArrowLeft")  j = i===0?0:(i%2===0?i-1:i);
+    L[j].focus();
+  } else if((k==="Enter"||kc===13||kc===23) && cur){
+    e.preventDefault(); cur.click();
+  } else if(k==="Escape"||k==="Backspace"||k==="GoBack"||k==="BrowserBack"||kc===4){
+    const open=document.querySelector(".card.sel");
+    if(open){ e.preventDefault(); open.click(); }
+  }
+});
+})();
