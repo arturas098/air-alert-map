@@ -52,3 +52,10 @@
 /* TV naršyklių GPU dažnai klaidingai piešia blur / didelius šešėlius (šviesūs stačiakampiai) – išjungiam */
 *,*::before,*::after{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
 .card,#detail,.legend,.top .chip,#radio-ind{box-shadow:none!important}
+/* lengvas TV režimas: be animacijų, be grūdo; kortelių fonas be color-mix (senos naršyklės jo nesupranta) */
+#grain{display:none!important}
+*,*::before,*::after{animation:none!important;transition:none!important}
+.card,#detail{background:rgba(14,14,16,.94)!important}
+.card[data-l="red"]{background:rgba(60,14,16,.94)!important}
+.card[data-l="yellow"]{background:rgba(52,44,10,.94)!important}
+.card[data-k="weather"],.card[data-k="chem"],.card[data-k="other"]{background:rgba(8,44,42,.94)!important}

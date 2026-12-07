@@ -243,7 +243,8 @@ const TV = !!window.TV_MODE;          // tv.html: be valdiklių, didelės kortel
 const W = () => innerWidth, H = () => innerHeight;
 // plati išdėstymo schema (kortelės dešinėje) tik gulsčiam ekranui; telefonui „desktop“ režime – kaip mobiliam
 const isWide = () => W()>=900 && W()>H();
-const DPR = () => Math.min(devicePixelRatio||1, 2);
+const DPR = () => TV ? 1 : Math.min(devicePixelRatio||1, 2);   // TV: 1× – 4 kartus mažiau pikselių
+if(!window.structuredClone) window.structuredClone = o => JSON.parse(JSON.stringify(o));   // senos TV naršyklės
 const BG="#0a0a0b", INK="233,230,223";
 const defs = svg.append("defs");
 function hatch(id,color,gap,w,op,ang){
@@ -254,7 +255,7 @@ function hatch(id,color,gap,w,op,ang){
 for(const k of ["red","yellow","white","teal","orange"]) hatch("h-"+k,COLOR[k],6,1.2,.55,45);
 
 // popieriaus grūdas – maža triukšmo plytelė kaip CSS fonas (be SVG filtrų)
-(()=>{const c=document.createElement("canvas");c.width=c.height=128;const x=c.getContext("2d");const d=x.createImageData(128,128);
+if(!TV)(()=>{const c=document.createElement("canvas");c.width=c.height=128;const x=c.getContext("2d");const d=x.createImageData(128,128);
   for(let i=0;i<d.data.length;i+=4){const v=Math.random()*255;d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=Math.random()*20;}
   x.putImageData(d,0,0);document.getElementById("grain").style.backgroundImage=`url(${c.toDataURL()})`;})();
 
@@ -300,12 +301,15 @@ function build(){
   const P2 = g=>new Path2D(path(g)||"");
   P = {
     grat: P2(d3.geoGraticule().step([2,1])()), land: P2(land), reg: P2(regMesh), inner: P2(inner),
-    roadsMaj: P2({type:"FeatureCollection",features:roads.filter(d=>d.properties.m===1)}),
-    roadsMin: P2({type:"FeatureCollection",features:roads.filter(d=>d.properties.m!==1)}),
-    rails: P2(rails), lakes: P2({type:"FeatureCollection",features:lakes}),
-    rivers: d3.groups(rivers,d=>Math.min(9,d.properties.scalerank|0)).map(([r,fs])=>[r,P2({type:"FeatureCollection",features:fs})]),
+    lakes: P2({type:"FeatureCollection",features:lakes}),
   };
-  const pl = places.filter(d=>d.properties.scalerank<=5 || ["LTU","LVA","EST"].includes(d.properties.adm0_a3)&&d.properties.scalerank<=7);
+  if(!TV){   // TV režime – be kelių, geležinkelių ir upių (per sunku silpnam TV)
+    P.roadsMaj = P2({type:"FeatureCollection",features:roads.filter(d=>d.properties.m===1)});
+    P.roadsMin = P2({type:"FeatureCollection",features:roads.filter(d=>d.properties.m!==1)});
+    P.rails = P2(rails);
+    P.rivers = d3.groups(rivers,d=>Math.min(9,d.properties.scalerank|0)).map(([r,fs])=>[r,P2({type:"FeatureCollection",features:fs})]);
+  }
+  const pl = places.filter(d=>TV ? (d.properties.featurecla.includes("capital")&&d.properties.scalerank<=3) : d.properties.scalerank<=5 || ["LTU","LVA","EST"].includes(d.properties.adm0_a3)&&d.properties.scalerank<=7);
   LABELS = pl.map(d=>({p:proj(d.geometry.coordinates),t:d.properties.name,r:d.properties.scalerank,cap:d.properties.featurecla.includes("capital")}));
 }
 // štrichų raštai (canvas)
@@ -326,25 +330,32 @@ function renderBase(t){
   const S=(p2,a,lw,dash)=>{ctx.strokeStyle=`rgba(${INK},${a})`;ctx.lineWidth=lw*px;ctx.setLineDash(dash?dash.map(v=>v*px):[]);ctx.stroke(p2);};
   S(P.grat,.05,.6);
   // vandens linijos aplink krantą
-  [38,31,25,20,15.5,12,9,6.5,4.5,3].forEach((r,i)=>{S(P.land,.07+i*.03,r*2);ctx.strokeStyle=BG;ctx.lineWidth=(r*2-1.1)*px;ctx.stroke(P.land);});
+  (TV?[12,6]:[38,31,25,20,15.5,12,9,6.5,4.5,3]).forEach((r,i)=>{S(P.land,.07+i*.03,r*2);ctx.strokeStyle=BG;ctx.lineWidth=(r*2-1.1)*px;ctx.stroke(P.land);});
   ctx.setLineDash([]);
   ctx.fillStyle="#0f0f10"; ctx.fill(P.land);
-  const m=new DOMMatrix().scale(px); PAT_LAND.setTransform(m); PAT_LAKE.setTransform(m);
-  ctx.fillStyle=PAT_LAND; ctx.fill(P.land);
+  if(!TV){
+    const m=new DOMMatrix().scale(px); PAT_LAND.setTransform(m); PAT_LAKE.setTransform(m);
+    ctx.fillStyle=PAT_LAND; ctx.fill(P.land);
+  }
   S(P.reg,.30,.6,[2.5,2.5]);
-  S(P.roadsMin,.11,.45); S(P.roadsMaj,.22,.7);
-  S(P.rails,.2,.5); S(P.rails,.22,2.2,[.5,5]); ctx.setLineDash([]);
-  for(const [r,p2] of P.rivers){ctx.strokeStyle="rgba(207,216,220,.35)";ctx.lineWidth=Math.max(.4,1.3-r*.1)*px;ctx.stroke(p2);}
-  ctx.fillStyle=BG; ctx.fill(P.lakes); ctx.fillStyle=PAT_LAKE; ctx.fill(P.lakes); S(P.lakes,.5,.6);
+  if(!TV){
+    S(P.roadsMin,.11,.45); S(P.roadsMaj,.22,.7);
+    S(P.rails,.2,.5); S(P.rails,.22,2.2,[.5,5]); ctx.setLineDash([]);
+    for(const [r,p2] of P.rivers){ctx.strokeStyle="rgba(207,216,220,.35)";ctx.lineWidth=Math.max(.4,1.3-r*.1)*px;ctx.stroke(p2);}
+  }
+  ctx.setLineDash([]);
+  ctx.fillStyle=BG; ctx.fill(P.lakes); if(!TV){ ctx.fillStyle=PAT_LAKE; ctx.fill(P.lakes); } S(P.lakes,.5,.6);
   // sienos – dvigubas pieštukas
   S(P.inner,.55,1.1); S(P.land,.85,1);
-  ctx.save(); ctx.translate(1.2*px,.8*px); S(P.inner,.3,.5); ctx.restore();
-  ctx.save(); ctx.translate(-1*px,1.1*px); S(P.land,.25,.5); ctx.restore();
+  if(!TV){
+    ctx.save(); ctx.translate(1.2*px,.8*px); S(P.inner,.3,.5); ctx.restore();
+    ctx.save(); ctx.translate(-1*px,1.1*px); S(P.land,.25,.5); ctx.restore();
+  }
   // užrašai – ekrano koordinatėmis, kad liktų ryškūs ir nesididintų
   ctx.setTransform(dpr,0,0,dpr,0,0);
   const mono = getComputedStyle(document.body).fontFamily;
   const txt=(s,x,y,size,a,opts={})=>{ctx.font=`${opts.w||400} ${opts.it?"italic ":""}${size}px ${opts.ff||mono}`;
-    ctx.letterSpacing=(opts.ls||0)+"px"; ctx.textAlign=opts.al||"left";
+    if("letterSpacing" in ctx) ctx.letterSpacing=(opts.ls||0)+"px"; ctx.textAlign=opts.al||"left";
     ctx.lineWidth=opts.sw||3; ctx.strokeStyle=BG; ctx.strokeText(s,x,y); ctx.fillStyle=opts.col||`rgba(${INK},${a})`; ctx.fillText(s,x,y);};
   SEA.forEach(([s,c,r])=>{const [x,y]=t.apply(proj(c));ctx.save();ctx.translate(x,y);ctx.rotate(r*Math.PI/180);
     txt(s,0,0,10,.45,{it:1,ls:3,al:"center",ff:"Georgia,serif",col:"rgba(207,216,220,.45)",sw:0});ctx.restore();});
@@ -378,9 +389,9 @@ function renderAlerts(){
     const hasReg = s.regions && Object.keys(s.regions).length;
     if(hasReg){               // sričių lygis: dažom sritis su pavojumi
       for(const [iso,rl] of Object.entries(s.regions)){ const f=RSHAPES[iso]; if(!f) continue; const rd=path(f);
-        gAlert.append("path").attr("d",rd).attr("fill",COLOR[rl]).attr("fill-opacity",.16).attr("pointer-events","none");
-        gAlert.append("path").attr("d",rd).attr("fill",`url(#h-${rl})`).attr("pointer-events","none");
-        gAlertEdge.append("path").attr("d",rd).attr("fill","none").attr("stroke",COLOR[rl]).attr("stroke-opacity",.2).attr("stroke-width",7)
+        gAlert.append("path").attr("d",rd).attr("fill",COLOR[rl]).attr("fill-opacity",TV?.34:.16).attr("pointer-events","none");
+        if(!TV) gAlert.append("path").attr("d",rd).attr("fill",`url(#h-${rl})`).attr("pointer-events","none");
+        if(!TV) gAlertEdge.append("path").attr("d",rd).attr("fill","none").attr("stroke",COLOR[rl]).attr("stroke-opacity",.2).attr("stroke-width",7)
           .attr("pointer-events","none").attr("vector-effect","non-scaling-stroke");
         gAlertEdge.append("path").attr("d",rd).attr("fill","none").attr("stroke",COLOR[rl]).attr("stroke-width",1.6)
           .attr("pointer-events","none").attr("vector-effect","non-scaling-stroke");
@@ -392,14 +403,14 @@ function renderAlerts(){
       }
     }
     const tn=tone(s), col=COLOR[tn];
-    gAlert.append("path").attr("d",d).attr("fill",col).attr("fill-opacity",lv==="white"?.05:(tn==="teal"&&lv==="yellow"?.10:.16)).attr("pointer-events","none");
-    if(lv!=="white") gAlert.append("path").attr("d",d).attr("fill",`url(#h-${tn})`).attr("fill-opacity",tn==="teal"&&lv==="yellow"?.6:1).attr("pointer-events","none");
-    if(lv!=="white") gAlertEdge.append("path").attr("d",d).attr("fill","none").attr("stroke",col).attr("stroke-opacity",.22)
+    gAlert.append("path").attr("d",d).attr("fill",col).attr("fill-opacity",lv==="white"?.05:(tn==="teal"&&lv==="yellow"?(TV?.2:.10):(TV?.34:.16))).attr("pointer-events","none");
+    if(lv!=="white" && !TV) gAlert.append("path").attr("d",d).attr("fill",`url(#h-${tn})`).attr("fill-opacity",tn==="teal"&&lv==="yellow"?.6:1).attr("pointer-events","none");
+    if(lv!=="white" && !TV) gAlertEdge.append("path").attr("d",d).attr("fill","none").attr("stroke",col).attr("stroke-opacity",.22)
       .attr("stroke-width",9).attr("stroke-linejoin","round").attr("pointer-events","none").attr("vector-effect","non-scaling-stroke");
     const e=gAlertEdge.append("path").attr("d",d).attr("fill","none").attr("stroke",col)
       .attr("stroke-width",lv==="white"?1.2:2.4).attr("stroke-opacity",lv==="white"?.55:1).attr("stroke-linejoin","round")
       .attr("pointer-events","none").attr("vector-effect","non-scaling-stroke");
-    if(lv==="red") e.append("animate").attr("attributeName","stroke-opacity").attr("values","1;.35;1").attr("dur",isAir(s)?"1.6s":"3s").attr("repeatCount","indefinite");
+    if(lv==="red" && !TV) e.append("animate").attr("attributeName","stroke-opacity").attr("values","1;.35;1").attr("dur",isAir(s)?"1.6s":"3s").attr("repeatCount","indefinite");
   });
   if(selected){gAlertEdge.append("path").attr("d",path(SHAPES[selected])).attr("fill","none").attr("stroke","#fff")
     .attr("stroke-width",1).attr("stroke-dasharray","4 3").attr("vector-effect","non-scaling-stroke").attr("pointer-events","none");}
