@@ -1,0 +1,1045 @@
+{
+ "LTU": {
+  "air": "down",
+  "weather": "ok",
+  "level": "yellow",
+  "kind": "weather",
+  "text": "Dangerous wind — Klaipėda county · Oro pavojaus būsena nenustatyta.",
+  "time": "2026-12-12T13:00:00+00:00",
+  "url": "https://meteoalarm.org?geocode=EMMA_ID:LT003",
+  "src": "MeteoAlarm",
+  "dateOnly": false,
+  "items": [
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Dangerous wind — Klaipėda county",
+    "event": "Dangerous wind",
+    "area": "Klaipėda county",
+    "severity": "Moderate",
+    "expires": "2026-12-13T03:59:59+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T13:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:LT003",
+    "src": "MeteoAlarm",
+    "regions": [
+     "LT-20",
+     "LT-21",
+     "LT-22",
+     "LT-28",
+     "LT-31",
+     "LT-46",
+     "LT-48"
+    ]
+   }
+  ],
+  "regions": {
+   "LT-20": "teal",
+   "LT-21": "teal",
+   "LT-22": "teal",
+   "LT-28": "teal",
+   "LT-31": "teal",
+   "LT-46": "teal",
+   "LT-48": "teal"
+  },
+  "regionsOnly": true,
+  "layers": {
+   "weather": {
+    "regions": {
+     "LT-20": "yellow",
+     "LT-21": "yellow",
+     "LT-22": "yellow",
+     "LT-28": "yellow",
+     "LT-31": "yellow",
+     "LT-46": "yellow",
+     "LT-48": "yellow"
+    },
+    "only": true,
+    "n": 1
+   }
+  }
+ },
+ "LVA": {
+  "air": "ok",
+  "weather": "ok",
+  "level": "yellow",
+  "kind": "weather",
+  "text": "Yellow Snow-Ice Warning — Tukums municipality  (+21 kiti įspėjimai)",
+  "time": "2026-12-12T17:00:00+00:00",
+  "url": "https://meteoalarm.org?polygon=b6641d98-10df-4722-902b-b64c26863b65,0,21,0",
+  "src": "MeteoAlarm",
+  "dateOnly": false,
+  "items": [
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Snow-Ice Warning — Tukums municipality",
+    "event": "Yellow Snow-Ice Warning",
+    "area": "Tukums municipality",
+    "severity": "Moderate",
+    "expires": "2026-12-13T13:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T17:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=b6641d98-10df-4722-902b-b64c26863b65,0,21,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Snow-Ice Warning — Talsi municipality",
+    "event": "Yellow Snow-Ice Warning",
+    "area": "Talsi municipality",
+    "severity": "Moderate",
+    "expires": "2026-12-13T13:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T17:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=b6641d98-10df-4722-902b-b64c26863b65,0,20,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Snow-Ice Warning — Valmiera municipality",
+    "event": "Yellow Snow-Ice Warning",
+    "area": "Valmiera municipality",
+    "severity": "Moderate",
+    "expires": "2026-12-13T13:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T17:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=b6641d98-10df-4722-902b-b64c26863b65,0,19,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Snow-Ice Warning — Olaine municipality",
+    "event": "Yellow Snow-Ice Warning",
+    "area": "Olaine municipality",
+    "severity": "Moderate",
+    "expires": "2026-12-13T13:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T17:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=b6641d98-10df-4722-902b-b64c26863b65,0,18,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Snow-Ice Warning — Adazi municipality",
+    "event": "Yellow Snow-Ice Warning",
+    "area": "Adazi municipality",
+    "severity": "Moderate",
+    "expires": "2026-12-13T13:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T17:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=b6641d98-10df-4722-902b-b64c26863b65,0,17,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Snow-Ice Warning — Limbazi municipality",
+    "event": "Yellow Snow-Ice Warning",
+    "area": "Limbazi municipality",
+    "severity": "Moderate",
+    "expires": "2026-12-13T13:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T17:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=b6641d98-10df-4722-902b-b64c26863b65,0,16,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Snow-Ice Warning — Valka municipality",
+    "event": "Yellow Snow-Ice Warning",
+    "area": "Valka municipality",
+    "severity": "Moderate",
+    "expires": "2026-12-13T13:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T17:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=b6641d98-10df-4722-902b-b64c26863b65,0,15,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Snow-Ice Warning — Marupe municipality",
+    "event": "Yellow Snow-Ice Warning",
+    "area": "Marupe municipality",
+    "severity": "Moderate",
+    "expires": "2026-12-13T13:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T17:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=b6641d98-10df-4722-902b-b64c26863b65,0,14,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Snow-Ice Warning — Kuldiga municipality",
+    "event": "Yellow Snow-Ice Warning",
+    "area": "Kuldiga municipality",
+    "severity": "Moderate",
+    "expires": "2026-12-13T13:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T17:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=b6641d98-10df-4722-902b-b64c26863b65,0,13,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Snow-Ice Warning — Kekava municipality",
+    "event": "Yellow Snow-Ice Warning",
+    "area": "Kekava municipality",
+    "severity": "Moderate",
+    "expires": "2026-12-13T13:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T17:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=b6641d98-10df-4722-902b-b64c26863b65,0,12,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Snow-Ice Warning — Ventspils municipality",
+    "event": "Yellow Snow-Ice Warning",
+    "area": "Ventspils municipality",
+    "severity": "Moderate",
+    "expires": "2026-12-13T13:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T17:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=b6641d98-10df-4722-902b-b64c26863b65,0,11,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Snow-Ice Warning — Jelgava municipality",
+    "event": "Yellow Snow-Ice Warning",
+    "area": "Jelgava municipality",
+    "severity": "Moderate",
+    "expires": "2026-12-13T13:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T17:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=b6641d98-10df-4722-902b-b64c26863b65,0,10,0",
+    "src": "MeteoAlarm",
+    "regions": [
+     "LV-JEL"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Snow-Ice Warning — Dobele municipality",
+    "event": "Yellow Snow-Ice Warning",
+    "area": "Dobele municipality",
+    "severity": "Moderate",
+    "expires": "2026-12-13T13:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T17:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=b6641d98-10df-4722-902b-b64c26863b65,0,9,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Snow-Ice Warning — Bauska municipality",
+    "event": "Yellow Snow-Ice Warning",
+    "area": "Bauska municipality",
+    "severity": "Moderate",
+    "expires": "2026-12-13T13:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T17:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=b6641d98-10df-4722-902b-b64c26863b65,0,8,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Snow-Ice Warning — Salaspils municipality",
+    "event": "Yellow Snow-Ice Warning",
+    "area": "Salaspils municipality",
+    "severity": "Moderate",
+    "expires": "2026-12-13T13:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T17:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=b6641d98-10df-4722-902b-b64c26863b65,0,7,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   }
+  ],
+  "regions": {
+   "LV-JEL": "teal",
+   "LV-JUR": "teal",
+   "LV-RIX": "teal"
+  },
+  "regionsOnly": false,
+  "layers": {
+   "weather": {
+    "regions": {
+     "LV-JEL": "yellow",
+     "LV-JUR": "yellow",
+     "LV-RIX": "yellow"
+    },
+    "only": false,
+    "n": 22
+   }
+  }
+ },
+ "EST": {
+  "air": "ok",
+  "weather": "ok",
+  "level": "yellow",
+  "kind": "weather",
+  "text": "Snowstorm Level 1 — Hiiu county  (+3 kiti įspėjimai)",
+  "time": "2026-12-12T04:00:00+00:00",
+  "url": "https://meteoalarm.org?polygon=1e6506ed-a70d-4bba-b57e-f309b87c81a9,0,0,1",
+  "src": "MeteoAlarm",
+  "dateOnly": false,
+  "items": [
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Snowstorm Level 1 — Hiiu county",
+    "event": "Snowstorm Level 1",
+    "area": "Hiiu county",
+    "severity": "Moderate",
+    "expires": "2026-12-13T05:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T04:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=1e6506ed-a70d-4bba-b57e-f309b87c81a9,0,0,1",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Snowstorm Level 1 — Hiiu county",
+    "event": "Snowstorm Level 1",
+    "area": "Hiiu county",
+    "severity": "Moderate",
+    "expires": "2026-12-13T05:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T04:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=1e6506ed-a70d-4bba-b57e-f309b87c81a9,0,0,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Snow Level 1 — Hiiu county",
+    "event": "Snow Level 1",
+    "area": "Hiiu county",
+    "severity": "Moderate",
+    "expires": "2026-12-13T05:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T04:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=4ccb7ab7-8f9c-4c28-9c06-e50091af3113,0,0,1",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Snow Level 1 — Hiiu county",
+    "event": "Snow Level 1",
+    "area": "Hiiu county",
+    "severity": "Moderate",
+    "expires": "2026-12-13T05:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T04:00:00+00:00",
+    "url": "https://meteoalarm.org?polygon=4ccb7ab7-8f9c-4c28-9c06-e50091af3113,0,0,0",
+    "src": "MeteoAlarm",
+    "regions": []
+   }
+  ],
+  "layers": {
+   "weather": {
+    "regions": {},
+    "only": false,
+    "n": 4
+   }
+  }
+ },
+ "FIN": {
+  "air": "none",
+  "weather": "ok",
+  "level": "yellow",
+  "kind": "weather",
+  "text": "Traffic weather warning — Uusimaa, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Etelä-Savo, Pohjois-Karjala  (+19 kiti įspėjimai) · Oro pavojaus būsena nenustatyta.",
+  "time": "2026-12-12T22:00:00+00:00",
+  "url": "https://meteoalarm.org?geocode=EMMA_ID:FI001",
+  "src": "MeteoAlarm",
+  "dateOnly": false,
+  "items": [
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Uusimaa, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Etelä-Savo, Pohjois-Karjala",
+    "event": "Traffic weather warning",
+    "area": "Uusimaa, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Etelä-Savo, Pohjois-Karjala",
+    "severity": "Moderate",
+    "expires": "2026-12-13T22:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI001",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-02",
+     "FI-04",
+     "FI-09",
+     "FI-13",
+     "FI-16",
+     "FI-18"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Uusimaa, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Etelä-Savo, Pohjois-Karjala",
+    "event": "Traffic weather warning",
+    "area": "Uusimaa, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Etelä-Savo, Pohjois-Karjala",
+    "severity": "Moderate",
+    "expires": "2026-12-13T22:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI041",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-02",
+     "FI-04",
+     "FI-09",
+     "FI-13",
+     "FI-16",
+     "FI-18"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Uusimaa, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Etelä-Savo, Pohjois-Karjala",
+    "event": "Traffic weather warning",
+    "area": "Uusimaa, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Etelä-Savo, Pohjois-Karjala",
+    "severity": "Moderate",
+    "expires": "2026-12-13T22:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI040",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-02",
+     "FI-04",
+     "FI-09",
+     "FI-13",
+     "FI-16",
+     "FI-18"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Uusimaa, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Etelä-Savo, Pohjois-Karjala",
+    "event": "Traffic weather warning",
+    "area": "Uusimaa, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Etelä-Savo, Pohjois-Karjala",
+    "severity": "Moderate",
+    "expires": "2026-12-13T22:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI036",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-02",
+     "FI-04",
+     "FI-09",
+     "FI-13",
+     "FI-16",
+     "FI-18"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Uusimaa, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Etelä-Savo, Pohjois-Karjala",
+    "event": "Traffic weather warning",
+    "area": "Uusimaa, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Etelä-Savo, Pohjois-Karjala",
+    "severity": "Moderate",
+    "expires": "2026-12-13T22:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI037",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-02",
+     "FI-04",
+     "FI-09",
+     "FI-13",
+     "FI-16",
+     "FI-18"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Uusimaa, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Etelä-Savo, Pohjois-Karjala",
+    "event": "Traffic weather warning",
+    "area": "Uusimaa, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Etelä-Savo, Pohjois-Karjala",
+    "severity": "Moderate",
+    "expires": "2026-12-13T22:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI034",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-02",
+     "FI-04",
+     "FI-09",
+     "FI-13",
+     "FI-16",
+     "FI-18"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Pedestrian weather warning — Uusimaa",
+    "event": "Pedestrian weather warning",
+    "area": "Uusimaa",
+    "severity": "Moderate",
+    "expires": "2026-12-12T22:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T12:53:17+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI034",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-18"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Ahvenanmaa, Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala",
+    "event": "Traffic weather warning",
+    "area": "Ahvenanmaa, Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala",
+    "severity": "Moderate",
+    "expires": "2026-12-12T22:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T12:53:17+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI001",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-02",
+     "FI-04",
+     "FI-06",
+     "FI-08",
+     "FI-09",
+     "FI-11",
+     "FI-13",
+     "FI-15",
+     "FI-16",
+     "FI-17",
+     "FI-18",
+     "FI-19"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Ahvenanmaa, Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala",
+    "event": "Traffic weather warning",
+    "area": "Ahvenanmaa, Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala",
+    "severity": "Moderate",
+    "expires": "2026-12-12T22:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T12:53:17+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI027",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-02",
+     "FI-04",
+     "FI-06",
+     "FI-08",
+     "FI-09",
+     "FI-11",
+     "FI-13",
+     "FI-15",
+     "FI-16",
+     "FI-17",
+     "FI-18",
+     "FI-19"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Ahvenanmaa, Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala",
+    "event": "Traffic weather warning",
+    "area": "Ahvenanmaa, Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala",
+    "severity": "Moderate",
+    "expires": "2026-12-12T22:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T12:53:17+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI041",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-02",
+     "FI-04",
+     "FI-06",
+     "FI-08",
+     "FI-09",
+     "FI-11",
+     "FI-13",
+     "FI-15",
+     "FI-16",
+     "FI-17",
+     "FI-18",
+     "FI-19"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Ahvenanmaa, Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala",
+    "event": "Traffic weather warning",
+    "area": "Ahvenanmaa, Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala",
+    "severity": "Moderate",
+    "expires": "2026-12-12T22:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T12:53:17+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI039",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-02",
+     "FI-04",
+     "FI-06",
+     "FI-08",
+     "FI-09",
+     "FI-11",
+     "FI-13",
+     "FI-15",
+     "FI-16",
+     "FI-17",
+     "FI-18",
+     "FI-19"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Ahvenanmaa, Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala",
+    "event": "Traffic weather warning",
+    "area": "Ahvenanmaa, Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala",
+    "severity": "Moderate",
+    "expires": "2026-12-12T22:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T12:53:17+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI038",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-02",
+     "FI-04",
+     "FI-06",
+     "FI-08",
+     "FI-09",
+     "FI-11",
+     "FI-13",
+     "FI-15",
+     "FI-16",
+     "FI-17",
+     "FI-18",
+     "FI-19"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Ahvenanmaa, Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala",
+    "event": "Traffic weather warning",
+    "area": "Ahvenanmaa, Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala",
+    "severity": "Moderate",
+    "expires": "2026-12-12T22:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T12:53:17+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI040",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-02",
+     "FI-04",
+     "FI-06",
+     "FI-08",
+     "FI-09",
+     "FI-11",
+     "FI-13",
+     "FI-15",
+     "FI-16",
+     "FI-17",
+     "FI-18",
+     "FI-19"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Ahvenanmaa, Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala",
+    "event": "Traffic weather warning",
+    "area": "Ahvenanmaa, Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala",
+    "severity": "Moderate",
+    "expires": "2026-12-12T22:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T12:53:17+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI036",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-02",
+     "FI-04",
+     "FI-06",
+     "FI-08",
+     "FI-09",
+     "FI-11",
+     "FI-13",
+     "FI-15",
+     "FI-16",
+     "FI-17",
+     "FI-18",
+     "FI-19"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Ahvenanmaa, Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala",
+    "event": "Traffic weather warning",
+    "area": "Ahvenanmaa, Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala",
+    "severity": "Moderate",
+    "expires": "2026-12-12T22:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-12T12:53:17+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI037",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-02",
+     "FI-04",
+     "FI-06",
+     "FI-08",
+     "FI-09",
+     "FI-11",
+     "FI-13",
+     "FI-15",
+     "FI-16",
+     "FI-17",
+     "FI-18",
+     "FI-19"
+    ]
+   }
+  ],
+  "regions": {
+   "FI-02": "teal",
+   "FI-04": "teal",
+   "FI-09": "teal",
+   "FI-13": "teal",
+   "FI-16": "teal",
+   "FI-18": "teal",
+   "FI-06": "teal",
+   "FI-08": "teal",
+   "FI-11": "teal",
+   "FI-15": "teal",
+   "FI-17": "teal",
+   "FI-19": "teal"
+  },
+  "regionsOnly": true,
+  "layers": {
+   "weather": {
+    "regions": {
+     "FI-02": "yellow",
+     "FI-04": "yellow",
+     "FI-09": "yellow",
+     "FI-13": "yellow",
+     "FI-16": "yellow",
+     "FI-18": "yellow",
+     "FI-06": "yellow",
+     "FI-08": "yellow",
+     "FI-11": "yellow",
+     "FI-15": "yellow",
+     "FI-17": "yellow",
+     "FI-19": "yellow"
+    },
+    "only": true,
+    "n": 20
+   }
+  }
+ },
+ "POL": {
+  "air": "ok",
+  "weather": "down",
+  "level": "white",
+  "text": "Aktyvių perspėjimų nėra.",
+  "time": "2026-12-12T13:44:07+00:00"
+ },
+ "KGD": {
+  "air": "none",
+  "weather": "ok",
+  "level": "yellow",
+  "kind": "weather",
+  "text": "Wind — Kaliningrado sritis: на побережье 17 м/с  (+1 kiti įspėjimai) · Oro pavojaus būsena nenustatyta.",
+  "time": "2026-12-11T19:00:00+00:00",
+  "url": "https://meteoinfo.ru/hazards",
+  "src": "Rosgidrometas (meteoinfo.ru)",
+  "dateOnly": false,
+  "items": [
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Wind — Kaliningrado sritis: на побережье 17 м/с",
+    "event": "Wind",
+    "area": "Kaliningrado sritis",
+    "severity": "1 lygis iš 3",
+    "expires": "2026-12-12T21:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "Wind",
+    "time": "2026-12-11T19:00:00+00:00",
+    "url": "https://meteoinfo.ru/hazards",
+    "src": "Rosgidrometas (meteoinfo.ru)",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Wind — Kaliningrado sritis: на побережье 17 м/с",
+    "event": "Wind",
+    "area": "Kaliningrado sritis",
+    "severity": "1 lygis iš 3",
+    "expires": "2026-12-13T07:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "Wind",
+    "time": "2026-12-12T10:00:00+00:00",
+    "url": "https://meteoinfo.ru/hazards",
+    "src": "Rosgidrometas (meteoinfo.ru)",
+    "regions": []
+   }
+  ],
+  "layers": {
+   "weather": {
+    "regions": {},
+    "only": false,
+    "n": 2
+   }
+  }
+ },
+ "UKR": {
+  "level": "red",
+  "kind": "air",
+  "regions": {
+   "UA-63": "yellow",
+   "UA-74": "yellow",
+   "UA-48": "red",
+   "UA-43": "red",
+   "UA-65": "yellow",
+   "UA-18": "yellow",
+   "UA-56": "yellow",
+   "UA-05": "yellow",
+   "UA-09": "red",
+   "UA-68": "yellow",
+   "UA-32": "yellow",
+   "UA-12": "yellow",
+   "UA-14": "yellow",
+   "UA-23": "red"
+  },
+  "regionsOnly": true,
+  "items": [
+   {
+    "level": "red",
+    "kind": "air",
+    "event": "Oro pavojus visoje srityje",
+    "area": "Luhans'k, Zaporizhzhya, Crimea, Mykolayiv",
+    "regions": [
+     "UA-09",
+     "UA-23",
+     "UA-43",
+     "UA-48"
+    ],
+    "time": "2026-12-12T13:44:07+00:00",
+    "src": "ukrainealarm.com",
+    "url": "https://map.ukrainealarm.com/"
+   },
+   {
+    "level": "yellow",
+    "kind": "air",
+    "event": "Pavojus dalyje srities (rajonuose / bendruomenėse)",
+    "area": "Vinnytsya: Вінницький район, Гайсинський район, Хмільницький район; Dnipropetrovs'k: Покровська територіальна громада, Червоногригорівська територіальна громада, м. Марганець та Марганецька територіальна громада, Синельниківський район; Donets'k: Маріупольський район, Бахмутський район, Покровський район, Волноваський район; Zhytomyr: Коростенський район, Житомирський район, Звягельський район, Бердичівський район; Kiev: Вишгородський район, Бучанський район; Rivne: Рівненський район, Сарненський район, Вараський район; Kharkiv: Вовчанська територіальна громада, Липецька територіальна громада; Kherson: Херсонський район, Бериславський район; Khmel'nyts'kyy: Шепетівський район, Хмельницький район; Chernihiv: Чернігівський район, Корюківський район, Ніжинський район",
+    "regions": [
+     "UA-05",
+     "UA-12",
+     "UA-14",
+     "UA-18",
+     "UA-32",
+     "UA-56",
+     "UA-63",
+     "UA-65",
+     "UA-68",
+     "UA-74"
+    ],
+    "time": "2026-12-12T13:44:07+00:00",
+    "src": "ukrainealarm.com",
+    "url": "https://map.ukrainealarm.com/"
+   }
+  ],
+  "text": "Oro pavojus: visoje srityje – 4, dalyje srities – 10 (iš 26).",
+  "time": "2026-12-12T13:44:07+00:00",
+  "src": "ukrainealarm.com",
+  "url": "https://map.ukrainealarm.com/",
+  "air": "ok"
+ },
+ "_meta": {
+  "checked": "2026-12-12T13:44:07+00:00",
+  "sources": {
+   "lt72": {
+    "ok": false,
+    "err": "HTTPError: HTTP Error 403: Forbidden",
+    "type": "air"
+   },
+   "lrt": {
+    "ok": true,
+    "n": 0,
+    "ms": 317,
+    "type": "air2"
+   },
+   "meteoalarm-lithuania": {
+    "ok": true,
+    "n": 1,
+    "ms": 5681,
+    "type": "weather"
+   },
+   "lv-nbs": {
+    "ok": true,
+    "n": 0,
+    "ms": 2169,
+    "type": "air"
+   },
+   "lsm": {
+    "ok": true,
+    "n": 0,
+    "ms": 640,
+    "type": "air2"
+   },
+   "meteoalarm-latvia": {
+    "ok": true,
+    "n": 22,
+    "ms": 6789,
+    "type": "weather"
+   },
+   "kriis": {
+    "ok": true,
+    "n": 0,
+    "ms": 732,
+    "type": "air"
+   },
+   "meteoalarm-estonia": {
+    "ok": true,
+    "n": 4,
+    "ms": 2480,
+    "type": "weather"
+   },
+   "meteoalarm-finland": {
+    "ok": true,
+    "n": 20,
+    "ms": 5724,
+    "type": "weather"
+   },
+   "rcb": {
+    "ok": true,
+    "n": 0,
+    "ms": 516,
+    "type": "air"
+   },
+   "meteoalarm-poland": {
+    "ok": false,
+    "err": "HTTPError: HTTP Error 500: Internal Server Error",
+    "type": "weather"
+   },
+   "favt-kgd": {
+    "ok": true,
+    "n": 0,
+    "ms": 1429,
+    "type": "air2",
+    "diag": {
+     "posts": 40,
+     "since": "2026-12-09T03:41+00:00",
+     "recent": [
+      "9797 '⬜️ Аэропорты — КАЛУГА (Грабцево) — ЯРОСЛАВЛЬ (Туношна) ✈️ СНЯТЫ ограничения на прием и вып'",
+      "9798 '▫️ Аэропорт ГЕЛЕНДЖИК ✈️ ВВЕДЕНЫ временные ограничения на прием и выпуск воздушных судов. '",
+      "9799 '⬜️ Аэропорт ГЕЛЕНДЖИК ✈️ СНЯТЫ временные ограничения на прием и выпуск воздушных судов. ✈️'"
+     ],
+     "kgd": []
+    }
+   },
+   "ru-news-kgd": {
+    "ok": true,
+    "n": 0,
+    "ms": 2737,
+    "type": "air2"
+   },
+   "rosgidromet-kgd": {
+    "ok": true,
+    "n": 2,
+    "ms": 3610,
+    "type": "weather"
+   },
+   "ukrainealarm.com": {
+    "ok": true,
+    "n": 14,
+    "of": 26,
+    "ms": 571
+   }
+  }
+ }
+}
