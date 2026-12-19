@@ -1,0 +1,739 @@
+{
+ "LTU": {
+  "air": "down",
+  "weather": "ok",
+  "level": "none",
+  "text": "Oro pavojaus būsena nenustatyta: oficialus šaltinis nepasiekiamas, žiniasklaidoje (LRT) pranešimų nėra. Sekite cell broadcast / lt72.lt. Orų įspėjimų nėra.",
+  "time": "2026-12-19T13:25:46+00:00"
+ },
+ "LVA": {
+  "air": "ok",
+  "weather": "ok",
+  "level": "white",
+  "text": "Aktyvių perspėjimų nėra.",
+  "time": "2026-12-19T13:25:46+00:00"
+ },
+ "EST": {
+  "air": "ok",
+  "weather": "ok",
+  "level": "white",
+  "text": "Aktyvių perspėjimų nėra.",
+  "time": "2026-12-19T13:25:46+00:00"
+ },
+ "FIN": {
+  "air": "none",
+  "weather": "ok",
+  "level": "yellow",
+  "kind": "weather",
+  "text": "Pedestrian weather warning — Satakunta, Kanta-Häme, Päijät-Häme, Kymenlaakso, Pirkanmaa  (+9 kiti įspėjimai) · Oro pavojaus būsena nenustatyta.",
+  "time": "2026-12-19T22:00:00+00:00",
+  "url": "https://meteoalarm.org?geocode=EMMA_ID:FI038",
+  "src": "MeteoAlarm",
+  "dateOnly": false,
+  "items": [
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Pedestrian weather warning — Satakunta, Kanta-Häme, Päijät-Häme, Kymenlaakso, Pirkanmaa",
+    "event": "Pedestrian weather warning",
+    "area": "Satakunta, Kanta-Häme, Päijät-Häme, Kymenlaakso, Pirkanmaa",
+    "severity": "Moderate",
+    "expires": "2026-12-21T10:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-19T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI038",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-06",
+     "FI-09",
+     "FI-11",
+     "FI-16",
+     "FI-17"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Pedestrian weather warning — Satakunta, Kanta-Häme, Päijät-Häme, Kymenlaakso, Pirkanmaa",
+    "event": "Pedestrian weather warning",
+    "area": "Satakunta, Kanta-Häme, Päijät-Häme, Kymenlaakso, Pirkanmaa",
+    "severity": "Moderate",
+    "expires": "2026-12-21T10:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-19T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI036",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-06",
+     "FI-09",
+     "FI-11",
+     "FI-16",
+     "FI-17"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Pedestrian weather warning — Satakunta, Kanta-Häme, Päijät-Häme, Kymenlaakso, Pirkanmaa",
+    "event": "Pedestrian weather warning",
+    "area": "Satakunta, Kanta-Häme, Päijät-Häme, Kymenlaakso, Pirkanmaa",
+    "severity": "Moderate",
+    "expires": "2026-12-21T10:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-19T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI037",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-06",
+     "FI-09",
+     "FI-11",
+     "FI-16",
+     "FI-17"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Pedestrian weather warning — Satakunta, Kanta-Häme, Päijät-Häme, Kymenlaakso, Pirkanmaa",
+    "event": "Pedestrian weather warning",
+    "area": "Satakunta, Kanta-Häme, Päijät-Häme, Kymenlaakso, Pirkanmaa",
+    "severity": "Moderate",
+    "expires": "2026-12-21T10:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-19T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI033",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-06",
+     "FI-09",
+     "FI-11",
+     "FI-16",
+     "FI-17"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Pedestrian weather warning — Satakunta, Kanta-Häme, Päijät-Häme, Kymenlaakso, Pirkanmaa",
+    "event": "Pedestrian weather warning",
+    "area": "Satakunta, Kanta-Häme, Päijät-Häme, Kymenlaakso, Pirkanmaa",
+    "severity": "Moderate",
+    "expires": "2026-12-21T10:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-19T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI031",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-06",
+     "FI-09",
+     "FI-11",
+     "FI-16",
+     "FI-17"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Päijät-Häme, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala",
+    "event": "Traffic weather warning",
+    "area": "Päijät-Häme, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala",
+    "severity": "Moderate",
+    "expires": "2026-12-20T15:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-19T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI001",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-04",
+     "FI-08",
+     "FI-13",
+     "FI-15",
+     "FI-16"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Päijät-Häme, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala",
+    "event": "Traffic weather warning",
+    "area": "Päijät-Häme, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala",
+    "severity": "Moderate",
+    "expires": "2026-12-20T15:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-19T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI027",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-04",
+     "FI-08",
+     "FI-13",
+     "FI-15",
+     "FI-16"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Päijät-Häme, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala",
+    "event": "Traffic weather warning",
+    "area": "Päijät-Häme, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala",
+    "severity": "Moderate",
+    "expires": "2026-12-20T15:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-19T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI041",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-04",
+     "FI-08",
+     "FI-13",
+     "FI-15",
+     "FI-16"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Päijät-Häme, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala",
+    "event": "Traffic weather warning",
+    "area": "Päijät-Häme, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala",
+    "severity": "Moderate",
+    "expires": "2026-12-20T15:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-19T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI039",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-04",
+     "FI-08",
+     "FI-13",
+     "FI-15",
+     "FI-16"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Päijät-Häme, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala",
+    "event": "Traffic weather warning",
+    "area": "Päijät-Häme, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala",
+    "severity": "Moderate",
+    "expires": "2026-12-20T15:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-19T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI037",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-04",
+     "FI-08",
+     "FI-13",
+     "FI-15",
+     "FI-16"
+    ]
+   }
+  ],
+  "regions": {
+   "FI-06": "teal",
+   "FI-09": "teal",
+   "FI-11": "teal",
+   "FI-16": "teal",
+   "FI-17": "teal",
+   "FI-04": "teal",
+   "FI-08": "teal",
+   "FI-13": "teal",
+   "FI-15": "teal"
+  },
+  "regionsOnly": true,
+  "layers": {
+   "weather": {
+    "regions": {
+     "FI-06": "yellow",
+     "FI-09": "yellow",
+     "FI-11": "yellow",
+     "FI-16": "yellow",
+     "FI-17": "yellow",
+     "FI-04": "yellow",
+     "FI-08": "yellow",
+     "FI-13": "yellow",
+     "FI-15": "yellow"
+    },
+    "only": true,
+    "n": 10
+   }
+  }
+ },
+ "POL": {
+  "air": "ok",
+  "weather": "ok",
+  "level": "yellow",
+  "kind": "weather",
+  "text": "Yellow Fog warning — Wielkopolskie Province Złotowski County  (+28 kiti įspėjimai)",
+  "time": "2026-12-19T19:00:00+00:00",
+  "url": "https://meteoalarm.org?geocode=EMMA_ID:PL3031",
+  "src": "MeteoAlarm",
+  "dateOnly": false,
+  "items": [
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Fog warning — Wielkopolskie Province Złotowski County",
+    "event": "Yellow Fog warning",
+    "area": "Wielkopolskie Province Złotowski County",
+    "severity": "Moderate",
+    "expires": "2026-12-20T09:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-19T19:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL3031",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-WP"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Fog warning — Wielkopolskie Province Wągrowiecki County",
+    "event": "Yellow Fog warning",
+    "area": "Wielkopolskie Province Wągrowiecki County",
+    "severity": "Moderate",
+    "expires": "2026-12-20T09:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-19T19:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL3028",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-WP"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Fog warning — Wielkopolskie Province Pilski County",
+    "event": "Yellow Fog warning",
+    "area": "Wielkopolskie Province Pilski County",
+    "severity": "Moderate",
+    "expires": "2026-12-20T09:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-19T19:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL3019",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-WP"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Fog warning — Warmińsko-mazurskie Province Iławski County",
+    "event": "Yellow Fog warning",
+    "area": "Warmińsko-mazurskie Province Iławski County",
+    "severity": "Moderate",
+    "expires": "2026-12-20T09:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-19T19:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL2807",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-WN"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Fog warning — Wielkopolskie Province Czarnkowsko-trzcianecki County",
+    "event": "Yellow Fog warning",
+    "area": "Wielkopolskie Province Czarnkowsko-trzcianecki County",
+    "severity": "Moderate",
+    "expires": "2026-12-20T09:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-19T19:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL3002",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-WP"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Fog warning — Warmińsko-mazurskie Province Elbląski County",
+    "event": "Yellow Fog warning",
+    "area": "Warmińsko-mazurskie Province Elbląski County",
+    "severity": "Moderate",
+    "expires": "2026-12-20T09:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-19T19:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL2804",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-WN"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Fog warning — Wielkopolskie Province Chodzieski County",
+    "event": "Yellow Fog warning",
+    "area": "Wielkopolskie Province Chodzieski County",
+    "severity": "Moderate",
+    "expires": "2026-12-20T09:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-19T19:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL3001",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-WP"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Fog warning — Warmińsko-mazurskie Province Elbląg County",
+    "event": "Yellow Fog warning",
+    "area": "Warmińsko-mazurskie Province Elbląg County",
+    "severity": "Moderate",
+    "expires": "2026-12-20T09:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-19T19:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL2861",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-WN"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Fog warning — Warmińsko-mazurskie Province Nowomiejski County",
+    "event": "Yellow Fog warning",
+    "area": "Warmińsko-mazurskie Province Nowomiejski County",
+    "severity": "Moderate",
+    "expires": "2026-12-20T09:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-19T19:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL2812",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-WN"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Wind warning — Podkarpackie Province Brzozowski County",
+    "event": "Yellow Wind warning",
+    "area": "Podkarpackie Province Brzozowski County",
+    "severity": "Moderate",
+    "expires": "2026-12-19T19:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-18T17:16:45+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1802",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-PK"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Wind warning — Podkarpackie Province Bieszczadzki County",
+    "event": "Yellow Wind warning",
+    "area": "Podkarpackie Province Bieszczadzki County",
+    "severity": "Moderate",
+    "expires": "2026-12-19T19:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-18T17:16:45+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1801",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-PK"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Wind warning — Małopolskie Province Gorlicki County",
+    "event": "Yellow Wind warning",
+    "area": "Małopolskie Province Gorlicki County",
+    "severity": "Moderate",
+    "expires": "2026-12-19T19:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-18T17:16:45+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1205",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-MA"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Wind warning — Śląskie Province Żywiecki County",
+    "event": "Yellow Wind warning",
+    "area": "Śląskie Province Żywiecki County",
+    "severity": "Moderate",
+    "expires": "2026-12-19T19:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-18T17:16:45+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL2417",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-SL"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Wind warning — Śląskie Province Bielsko-Biała County",
+    "event": "Yellow Wind warning",
+    "area": "Śląskie Province Bielsko-Biała County",
+    "severity": "Moderate",
+    "expires": "2026-12-19T19:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-18T17:16:45+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL2461",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-SL"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Wind warning — Śląskie Province Bielski County",
+    "event": "Yellow Wind warning",
+    "area": "Śląskie Province Bielski County",
+    "severity": "Moderate",
+    "expires": "2026-12-19T19:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2026-12-18T17:16:45+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL2402",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-SL"
+    ]
+   }
+  ],
+  "regions": {
+   "PL-WP": "teal",
+   "PL-WN": "teal",
+   "PL-PK": "teal",
+   "PL-MA": "teal",
+   "PL-SL": "teal"
+  },
+  "regionsOnly": true,
+  "layers": {
+   "weather": {
+    "regions": {
+     "PL-WP": "yellow",
+     "PL-WN": "yellow",
+     "PL-PK": "yellow",
+     "PL-MA": "yellow",
+     "PL-SL": "yellow"
+    },
+    "only": true,
+    "n": 29
+   }
+  }
+ },
+ "KGD": {
+  "air": "none",
+  "weather": "ok",
+  "level": "none",
+  "text": "Oro pavojaus būsena nenustatyta: oficialūs Rusijos signalai skelbiami tik „Max“ programėlėje. Chrabrovo oro uostas be apribojimų, TASS / RIA pranešimų nėra. Orų įspėjimų nėra.",
+  "time": "2026-12-19T13:25:46+00:00"
+ },
+ "UKR": {
+  "level": "red",
+  "kind": "air",
+  "regions": {
+   "UA-53": "yellow",
+   "UA-14": "yellow",
+   "UA-18": "yellow",
+   "UA-12": "yellow",
+   "UA-59": "yellow",
+   "UA-32": "yellow",
+   "UA-30": "yellow",
+   "UA-43": "red",
+   "UA-74": "yellow",
+   "UA-71": "yellow",
+   "UA-23": "red",
+   "UA-56": "yellow",
+   "UA-63": "yellow",
+   "UA-09": "red",
+   "UA-68": "yellow",
+   "UA-07": "yellow"
+  },
+  "regionsOnly": true,
+  "items": [
+   {
+    "level": "red",
+    "kind": "air",
+    "event": "Oro pavojus visoje srityje",
+    "area": "Luhans'k, Zaporizhzhya, Crimea",
+    "regions": [
+     "UA-09",
+     "UA-23",
+     "UA-43"
+    ],
+    "time": "2026-12-19T13:25:46+00:00",
+    "src": "ukrainealarm.com",
+    "url": "https://map.ukrainealarm.com/"
+   },
+   {
+    "level": "yellow",
+    "kind": "air",
+    "event": "Pavojus dalyje srities (rajonuose / bendruomenėse)",
+    "area": "Volyn: Луцький район, Камінь-Каширський район; Dnipropetrovs'k: Покровська територіальна громада, Червоногригорівська територіальна громада, м. Марганець та Марганецька територіальна громада, Синельниківський район; Donets'k: Волноваський район, Покровський район, Бахмутський район, Маріупольський район; Zhytomyr: Коростенський район; Kiev City; Kiev: Броварський район, Вишгородський район, Бориспільський район, Обухівський район; Poltava: Миргородський район, Лубенський район; Rivne: Сарненський район, Рівненський район, Дубенський район; Sumy: Сумський район, Охтирський район; Kharkiv: Вовчанська територіальна громада, Липецька територіальна громада, Чугуївський район, Харківський район; Khmel'nyts'kyy: Шепетівський район; Cherkasy: Золотоніський район, Черкаський район; Chernihiv: Чернігівський район, Корюківський район, Ніжинський район, Прилуцький район",
+    "regions": [
+     "UA-07",
+     "UA-12",
+     "UA-14",
+     "UA-18",
+     "UA-30",
+     "UA-32",
+     "UA-53",
+     "UA-56",
+     "UA-59",
+     "UA-63",
+     "UA-68",
+     "UA-71",
+     "UA-74"
+    ],
+    "time": "2026-12-19T13:25:46+00:00",
+    "src": "ukrainealarm.com",
+    "url": "https://map.ukrainealarm.com/"
+   }
+  ],
+  "text": "Oro pavojus: visoje srityje – 3, dalyje srities – 13 (iš 26).",
+  "time": "2026-12-19T13:25:46+00:00",
+  "src": "ukrainealarm.com",
+  "url": "https://map.ukrainealarm.com/",
+  "air": "ok"
+ },
+ "_meta": {
+  "checked": "2026-12-19T13:25:46+00:00",
+  "sources": {
+   "lt72": {
+    "ok": false,
+    "err": "HTTPError: HTTP Error 403: Forbidden",
+    "type": "air"
+   },
+   "lrt": {
+    "ok": true,
+    "n": 0,
+    "ms": 129,
+    "type": "air2"
+   },
+   "meteoalarm-lithuania": {
+    "ok": true,
+    "n": 0,
+    "ms": 501,
+    "type": "weather"
+   },
+   "lv-nbs": {
+    "ok": true,
+    "n": 0,
+    "ms": 1992,
+    "type": "air"
+   },
+   "lsm": {
+    "ok": true,
+    "n": 0,
+    "ms": 933,
+    "type": "air2"
+   },
+   "meteoalarm-latvia": {
+    "ok": true,
+    "n": 0,
+    "ms": 966,
+    "type": "weather"
+   },
+   "kriis": {
+    "ok": true,
+    "n": 0,
+    "ms": 485,
+    "type": "air"
+   },
+   "meteoalarm-estonia": {
+    "ok": true,
+    "n": 0,
+    "ms": 499,
+    "type": "weather"
+   },
+   "meteoalarm-finland": {
+    "ok": true,
+    "n": 10,
+    "ms": 529,
+    "type": "weather"
+   },
+   "rcb": {
+    "ok": true,
+    "n": 0,
+    "ms": 519,
+    "type": "air"
+   },
+   "meteoalarm-poland": {
+    "ok": true,
+    "n": 29,
+    "ms": 1003,
+    "type": "weather"
+   },
+   "favt-kgd": {
+    "ok": true,
+    "n": 0,
+    "ms": 904,
+    "type": "air2",
+    "diag": {
+     "posts": 20,
+     "since": "2026-12-17T04:22+00:00",
+     "recent": [],
+     "kgd": []
+    }
+   },
+   "ru-news-kgd": {
+    "ok": true,
+    "n": 0,
+    "ms": 2095,
+    "type": "air2"
+   },
+   "rosgidromet-kgd": {
+    "ok": true,
+    "n": 0,
+    "ms": 1841,
+    "type": "weather"
+   },
+   "ukrainealarm.com": {
+    "ok": true,
+    "n": 16,
+    "of": 26,
+    "ms": 489
+   }
+  }
+ }
+}
