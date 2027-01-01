@@ -1,0 +1,12 @@
+.git
+.github
+.env
+.env.*
+*.pem
+*.key
+**/__pycache__
+**/*.pyc
+docs
+alerts.json
+history.json
+ua-cache.json
