@@ -1,0 +1,973 @@
+{
+ "LTU": {
+  "air": "down",
+  "weather": "ok",
+  "level": "yellow",
+  "kind": "weather",
+  "text": "Dangerous wind — Klaipėda county · Oro pavojaus būsena nenustatyta.",
+  "time": "2027-01-02T17:29:30+00:00",
+  "url": "https://meteoalarm.org?geocode=EMMA_ID:LT003",
+  "src": "MeteoAlarm",
+  "dateOnly": false,
+  "items": [
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Dangerous wind — Klaipėda county",
+    "event": "Dangerous wind",
+    "area": "Klaipėda county",
+    "severity": "Moderate",
+    "expires": "2027-01-03T17:59:59+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2027-01-02T17:29:30+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:LT003",
+    "src": "MeteoAlarm",
+    "regions": [
+     "LT-20",
+     "LT-21",
+     "LT-22",
+     "LT-28",
+     "LT-31",
+     "LT-46",
+     "LT-48"
+    ]
+   }
+  ],
+  "regions": {
+   "LT-20": "teal",
+   "LT-21": "teal",
+   "LT-22": "teal",
+   "LT-28": "teal",
+   "LT-31": "teal",
+   "LT-46": "teal",
+   "LT-48": "teal"
+  },
+  "regionsOnly": true,
+  "layers": {
+   "weather": {
+    "regions": {
+     "LT-20": "yellow",
+     "LT-21": "yellow",
+     "LT-22": "yellow",
+     "LT-28": "yellow",
+     "LT-31": "yellow",
+     "LT-46": "yellow",
+     "LT-48": "yellow"
+    },
+    "only": true,
+    "n": 1
+   }
+  }
+ },
+ "LVA": {
+  "air": "ok",
+  "weather": "ok",
+  "level": "white",
+  "text": "Aktyvių perspėjimų nėra.",
+  "time": "2027-01-02T20:49:31+00:00"
+ },
+ "EST": {
+  "air": "ok",
+  "weather": "ok",
+  "level": "white",
+  "text": "Aktyvių perspėjimų nėra.",
+  "time": "2027-01-02T20:49:31+00:00"
+ },
+ "FIN": {
+  "air": "none",
+  "weather": "ok",
+  "level": "yellow",
+  "kind": "weather",
+  "text": "Traffic weather warning — Kolari, Muonio, Kittilä, Inari, Utsjoki, Enontekiö  (+19 kiti įspėjimai) · Oro pavojaus būsena nenustatyta.",
+  "time": "2027-01-02T18:00:09+00:00",
+  "url": "https://meteoalarm.org?geocode=EMMA_ID:FI004",
+  "src": "MeteoAlarm",
+  "dateOnly": false,
+  "items": [
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Kolari, Muonio, Kittilä, Inari, Utsjoki, Enontekiö",
+    "event": "Traffic weather warning",
+    "area": "Kolari, Muonio, Kittilä, Inari, Utsjoki, Enontekiö",
+    "severity": "Moderate",
+    "expires": "2027-01-02T22:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2027-01-02T18:00:09+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI004",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Kolari, Muonio, Kittilä, Inari, Utsjoki, Enontekiö",
+    "event": "Traffic weather warning",
+    "area": "Kolari, Muonio, Kittilä, Inari, Utsjoki, Enontekiö",
+    "severity": "Moderate",
+    "expires": "2027-01-02T22:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2027-01-02T18:00:09+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI002",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Kolari, Muonio, Kittilä, Inari, Utsjoki, Enontekiö",
+    "event": "Traffic weather warning",
+    "area": "Kolari, Muonio, Kittilä, Inari, Utsjoki, Enontekiö",
+    "severity": "Moderate",
+    "expires": "2027-01-02T22:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2027-01-02T18:00:09+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI003",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Kolari, Muonio, Kittilä, Inari, Utsjoki, Enontekiö",
+    "event": "Traffic weather warning",
+    "area": "Kolari, Muonio, Kittilä, Inari, Utsjoki, Enontekiö",
+    "severity": "Moderate",
+    "expires": "2027-01-02T22:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2027-01-02T18:00:09+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI009",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Kolari, Muonio, Kittilä, Inari, Utsjoki, Enontekiö",
+    "event": "Traffic weather warning",
+    "area": "Kolari, Muonio, Kittilä, Inari, Utsjoki, Enontekiö",
+    "severity": "Moderate",
+    "expires": "2027-01-02T22:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2027-01-02T18:00:09+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI010",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Kolari, Muonio, Kittilä, Inari, Utsjoki, Enontekiö",
+    "event": "Traffic weather warning",
+    "area": "Kolari, Muonio, Kittilä, Inari, Utsjoki, Enontekiö",
+    "severity": "Moderate",
+    "expires": "2027-01-02T22:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2027-01-02T18:00:09+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI011",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala, Etelä-Pohjanmaa, Pohjanmaa",
+    "event": "Traffic weather warning",
+    "area": "Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala, Etelä-Pohjanmaa, Pohjanmaa",
+    "severity": "Moderate",
+    "expires": "2027-01-03T18:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2027-01-02T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI029",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-02",
+     "FI-03",
+     "FI-04",
+     "FI-06",
+     "FI-08",
+     "FI-09",
+     "FI-11",
+     "FI-12",
+     "FI-13",
+     "FI-15",
+     "FI-16",
+     "FI-17",
+     "FI-18",
+     "FI-19"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala, Etelä-Pohjanmaa, Pohjanmaa",
+    "event": "Traffic weather warning",
+    "area": "Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala, Etelä-Pohjanmaa, Pohjanmaa",
+    "severity": "Moderate",
+    "expires": "2027-01-03T18:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2027-01-02T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI030",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-02",
+     "FI-03",
+     "FI-04",
+     "FI-06",
+     "FI-08",
+     "FI-09",
+     "FI-11",
+     "FI-12",
+     "FI-13",
+     "FI-15",
+     "FI-16",
+     "FI-17",
+     "FI-18",
+     "FI-19"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala, Etelä-Pohjanmaa, Pohjanmaa",
+    "event": "Traffic weather warning",
+    "area": "Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala, Etelä-Pohjanmaa, Pohjanmaa",
+    "severity": "Moderate",
+    "expires": "2027-01-03T18:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2027-01-02T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI001",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-02",
+     "FI-03",
+     "FI-04",
+     "FI-06",
+     "FI-08",
+     "FI-09",
+     "FI-11",
+     "FI-12",
+     "FI-13",
+     "FI-15",
+     "FI-16",
+     "FI-17",
+     "FI-18",
+     "FI-19"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala, Etelä-Pohjanmaa, Pohjanmaa",
+    "event": "Traffic weather warning",
+    "area": "Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala, Etelä-Pohjanmaa, Pohjanmaa",
+    "severity": "Moderate",
+    "expires": "2027-01-03T18:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2027-01-02T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI027",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-02",
+     "FI-03",
+     "FI-04",
+     "FI-06",
+     "FI-08",
+     "FI-09",
+     "FI-11",
+     "FI-12",
+     "FI-13",
+     "FI-15",
+     "FI-16",
+     "FI-17",
+     "FI-18",
+     "FI-19"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala, Etelä-Pohjanmaa, Pohjanmaa",
+    "event": "Traffic weather warning",
+    "area": "Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala, Etelä-Pohjanmaa, Pohjanmaa",
+    "severity": "Moderate",
+    "expires": "2027-01-03T18:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2027-01-02T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI041",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-02",
+     "FI-03",
+     "FI-04",
+     "FI-06",
+     "FI-08",
+     "FI-09",
+     "FI-11",
+     "FI-12",
+     "FI-13",
+     "FI-15",
+     "FI-16",
+     "FI-17",
+     "FI-18",
+     "FI-19"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala, Etelä-Pohjanmaa, Pohjanmaa",
+    "event": "Traffic weather warning",
+    "area": "Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala, Etelä-Pohjanmaa, Pohjanmaa",
+    "severity": "Moderate",
+    "expires": "2027-01-03T18:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2027-01-02T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI039",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-02",
+     "FI-03",
+     "FI-04",
+     "FI-06",
+     "FI-08",
+     "FI-09",
+     "FI-11",
+     "FI-12",
+     "FI-13",
+     "FI-15",
+     "FI-16",
+     "FI-17",
+     "FI-18",
+     "FI-19"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala, Etelä-Pohjanmaa, Pohjanmaa",
+    "event": "Traffic weather warning",
+    "area": "Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala, Etelä-Pohjanmaa, Pohjanmaa",
+    "severity": "Moderate",
+    "expires": "2027-01-03T18:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2027-01-02T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI038",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-02",
+     "FI-03",
+     "FI-04",
+     "FI-06",
+     "FI-08",
+     "FI-09",
+     "FI-11",
+     "FI-12",
+     "FI-13",
+     "FI-15",
+     "FI-16",
+     "FI-17",
+     "FI-18",
+     "FI-19"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala, Etelä-Pohjanmaa, Pohjanmaa",
+    "event": "Traffic weather warning",
+    "area": "Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala, Etelä-Pohjanmaa, Pohjanmaa",
+    "severity": "Moderate",
+    "expires": "2027-01-03T18:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2027-01-02T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI040",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-02",
+     "FI-03",
+     "FI-04",
+     "FI-06",
+     "FI-08",
+     "FI-09",
+     "FI-11",
+     "FI-12",
+     "FI-13",
+     "FI-15",
+     "FI-16",
+     "FI-17",
+     "FI-18",
+     "FI-19"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Traffic weather warning — Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala, Etelä-Pohjanmaa, Pohjanmaa",
+    "event": "Traffic weather warning",
+    "area": "Varsinais-Suomi, Satakunta, Uusimaa, Kanta-Häme, Päijät-Häme, Kymenlaakso, Etelä-Karjala, Pirkanmaa, Keski-Suomi, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala, Etelä-Pohjanmaa, Pohjanmaa",
+    "severity": "Moderate",
+    "expires": "2027-01-03T18:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2027-01-02T22:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:FI036",
+    "src": "MeteoAlarm",
+    "regions": [
+     "FI-02",
+     "FI-03",
+     "FI-04",
+     "FI-06",
+     "FI-08",
+     "FI-09",
+     "FI-11",
+     "FI-12",
+     "FI-13",
+     "FI-15",
+     "FI-16",
+     "FI-17",
+     "FI-18",
+     "FI-19"
+    ]
+   }
+  ],
+  "regions": {
+   "FI-02": "teal",
+   "FI-03": "teal",
+   "FI-04": "teal",
+   "FI-06": "teal",
+   "FI-08": "teal",
+   "FI-09": "teal",
+   "FI-11": "teal",
+   "FI-12": "teal",
+   "FI-13": "teal",
+   "FI-15": "teal",
+   "FI-16": "teal",
+   "FI-17": "teal",
+   "FI-18": "teal",
+   "FI-19": "teal"
+  },
+  "regionsOnly": false,
+  "layers": {
+   "weather": {
+    "regions": {
+     "FI-02": "yellow",
+     "FI-03": "yellow",
+     "FI-04": "yellow",
+     "FI-06": "yellow",
+     "FI-08": "yellow",
+     "FI-09": "yellow",
+     "FI-11": "yellow",
+     "FI-12": "yellow",
+     "FI-13": "yellow",
+     "FI-15": "yellow",
+     "FI-16": "yellow",
+     "FI-17": "yellow",
+     "FI-18": "yellow",
+     "FI-19": "yellow"
+    },
+    "only": false,
+    "n": 20
+   }
+  }
+ },
+ "POL": {
+  "air": "down",
+  "weather": "ok",
+  "level": "red",
+  "kind": "weather",
+  "text": "Orange snow-ice warning — Podkarpackie Province Leski County  (+32 kiti įspėjimai) · Oro pavojaus būsena nenustatyta.",
+  "time": "2027-01-02T20:00:00+00:00",
+  "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1821",
+  "src": "MeteoAlarm",
+  "dateOnly": false,
+  "items": [
+   {
+    "level": "red",
+    "kind": "weather",
+    "text": "Orange snow-ice warning — Podkarpackie Province Leski County",
+    "event": "Orange snow-ice warning",
+    "area": "Podkarpackie Province Leski County",
+    "severity": "Severe",
+    "expires": "2027-01-03T15:00:00+00:00",
+    "aw": "orange",
+    "wtype": "",
+    "time": "2027-01-02T20:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1821",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-PK"
+    ]
+   },
+   {
+    "level": "red",
+    "kind": "weather",
+    "text": "Orange snow-ice warning — Podkarpackie Province Sanocki County",
+    "event": "Orange snow-ice warning",
+    "area": "Podkarpackie Province Sanocki County",
+    "severity": "Severe",
+    "expires": "2027-01-03T15:00:00+00:00",
+    "aw": "orange",
+    "wtype": "",
+    "time": "2027-01-02T20:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1817",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-PK"
+    ]
+   },
+   {
+    "level": "red",
+    "kind": "weather",
+    "text": "Orange snow-ice warning — Podkarpackie Province Bieszczadzki County",
+    "event": "Orange snow-ice warning",
+    "area": "Podkarpackie Province Bieszczadzki County",
+    "severity": "Severe",
+    "expires": "2027-01-03T15:00:00+00:00",
+    "aw": "orange",
+    "wtype": "",
+    "time": "2027-01-02T20:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1801",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-PK"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Dolnośląskie Province Kłodzki County",
+    "event": "Yellow snow-ice warning",
+    "area": "Dolnośląskie Province Kłodzki County",
+    "severity": "Moderate",
+    "expires": "2027-01-03T06:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2027-01-02T17:30:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL0208",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-DS"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Wind warning — Eastern coastal zone",
+    "event": "Yellow Wind warning",
+    "area": "Eastern coastal zone",
+    "severity": "Moderate",
+    "expires": "2027-01-03T06:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2027-01-02T18:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL805",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow Wind warning — Central coastal zone",
+    "event": "Yellow Wind warning",
+    "area": "Central coastal zone",
+    "severity": "Moderate",
+    "expires": "2027-01-03T04:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2027-01-02T18:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL804",
+    "src": "MeteoAlarm",
+    "regions": []
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Podkarpackie Province Krosno County",
+    "event": "Yellow snow-ice warning",
+    "area": "Podkarpackie Province Krosno County",
+    "severity": "Moderate",
+    "expires": "2027-01-03T15:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2027-01-02T23:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1861",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-PK"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Podkarpackie Province Przemyśl County",
+    "event": "Yellow snow-ice warning",
+    "area": "Podkarpackie Province Przemyśl County",
+    "severity": "Moderate",
+    "expires": "2027-01-03T15:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2027-01-02T23:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1862",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-PK"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Podkarpackie Province Strzyżowski County",
+    "event": "Yellow snow-ice warning",
+    "area": "Podkarpackie Province Strzyżowski County",
+    "severity": "Moderate",
+    "expires": "2027-01-03T15:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2027-01-02T23:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1819",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-PK"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Podkarpackie Province Rzeszowski County",
+    "event": "Yellow snow-ice warning",
+    "area": "Podkarpackie Province Rzeszowski County",
+    "severity": "Moderate",
+    "expires": "2027-01-03T15:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2027-01-02T23:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1816",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-PK"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Podkarpackie Province Przeworski County",
+    "event": "Yellow snow-ice warning",
+    "area": "Podkarpackie Province Przeworski County",
+    "severity": "Moderate",
+    "expires": "2027-01-03T15:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2027-01-02T23:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1814",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-PK"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Podkarpackie Province Ropczycko-sędziszowski County",
+    "event": "Yellow snow-ice warning",
+    "area": "Podkarpackie Province Ropczycko-sędziszowski County",
+    "severity": "Moderate",
+    "expires": "2027-01-03T15:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2027-01-02T23:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1815",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-PK"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Podkarpackie Province Łańcucki County",
+    "event": "Yellow snow-ice warning",
+    "area": "Podkarpackie Province Łańcucki County",
+    "severity": "Moderate",
+    "expires": "2027-01-03T15:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2027-01-02T23:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1810",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-PK"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Podkarpackie Province Jasielski County",
+    "event": "Yellow snow-ice warning",
+    "area": "Podkarpackie Province Jasielski County",
+    "severity": "Moderate",
+    "expires": "2027-01-03T15:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2027-01-02T23:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1805",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-PK"
+    ]
+   },
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Yellow snow-ice warning — Podkarpackie Province Przemyski County",
+    "event": "Yellow snow-ice warning",
+    "area": "Podkarpackie Province Przemyski County",
+    "severity": "Moderate",
+    "expires": "2027-01-03T15:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "",
+    "time": "2027-01-02T23:00:00+00:00",
+    "url": "https://meteoalarm.org?geocode=EMMA_ID:PL1813",
+    "src": "MeteoAlarm",
+    "regions": [
+     "PL-PK"
+    ]
+   }
+  ],
+  "regions": {
+   "PL-PK": "teal",
+   "PL-DS": "teal",
+   "PL-MA": "teal"
+  },
+  "regionsOnly": false,
+  "layers": {
+   "weather": {
+    "regions": {
+     "PL-PK": "orange",
+     "PL-DS": "yellow",
+     "PL-MA": "yellow"
+    },
+    "only": false,
+    "n": 33
+   }
+  }
+ },
+ "KGD": {
+  "air": "none",
+  "weather": "ok",
+  "level": "yellow",
+  "kind": "weather",
+  "text": "Wind — Kaliningrado sritis: Ветер юго-западный, западный 14-19 м/с · Oro pavojaus būsena nenustatyta.",
+  "time": "2027-01-02T19:00:00+00:00",
+  "url": "https://meteoinfo.ru/hazards",
+  "src": "Rosgidrometas (meteoinfo.ru)",
+  "dateOnly": false,
+  "items": [
+   {
+    "level": "yellow",
+    "kind": "weather",
+    "text": "Wind — Kaliningrado sritis: Ветер юго-западный, западный 14-19 м/с",
+    "event": "Wind",
+    "area": "Kaliningrado sritis",
+    "severity": "1 lygis iš 3",
+    "expires": "2027-01-03T10:00:00+00:00",
+    "aw": "yellow",
+    "wtype": "Wind",
+    "time": "2027-01-02T19:00:00+00:00",
+    "url": "https://meteoinfo.ru/hazards",
+    "src": "Rosgidrometas (meteoinfo.ru)",
+    "regions": []
+   }
+  ],
+  "layers": {
+   "weather": {
+    "regions": {},
+    "only": false,
+    "n": 1
+   }
+  }
+ },
+ "UKR": {
+  "level": "red",
+  "kind": "air",
+  "regions": {
+   "UA-59": "yellow",
+   "UA-32": "yellow",
+   "UA-23": "red",
+   "UA-30": "yellow",
+   "UA-43": "red",
+   "UA-35": "yellow",
+   "UA-74": "yellow",
+   "UA-12": "yellow",
+   "UA-09": "red",
+   "UA-71": "yellow",
+   "UA-53": "yellow",
+   "UA-14": "yellow",
+   "UA-18": "yellow",
+   "UA-63": "red"
+  },
+  "regionsOnly": true,
+  "items": [
+   {
+    "level": "red",
+    "kind": "air",
+    "event": "Oro pavojus visoje srityje",
+    "area": "Luhans'k, Zaporizhzhya, Crimea, Kharkiv",
+    "regions": [
+     "UA-09",
+     "UA-23",
+     "UA-43",
+     "UA-63"
+    ],
+    "time": "2027-01-02T20:49:31+00:00",
+    "src": "ukrainealarm.com",
+    "url": "https://map.ukrainealarm.com/"
+   },
+   {
+    "level": "yellow",
+    "kind": "air",
+    "event": "Pavojus dalyje srities (rajonuose / bendruomenėse)",
+    "area": "Dnipropetrovs'k: Покровська територіальна громада, Червоногригорівська територіальна громада, м. Марганець та Марганецька територіальна громада, м. Нікополь та Нікопольська територіальна громада; Donets'k: Кальміуський район, Маріупольський район, Бахмутський район, Покровський район; Zhytomyr: Коростенський район, Звягельський район, Житомирський район; Kiev City; Kiev: Вишгородський район, Броварський район, Бориспільський район, Бучанський район; Kirovohrad: Олександрійський район; Poltava: Полтавський район, Кременчуцький район, Лубенський район, Миргородський район; Sumy: Сумський район, Охтирський район, Конотопський район, Шосткинський район; Cherkasy: Черкаський район, Золотоніський район; Chernihiv: Чернігівський район, Корюківський район, Ніжинський район, Новгород-Сіверський район",
+    "regions": [
+     "UA-12",
+     "UA-14",
+     "UA-18",
+     "UA-30",
+     "UA-32",
+     "UA-35",
+     "UA-53",
+     "UA-59",
+     "UA-71",
+     "UA-74"
+    ],
+    "time": "2027-01-02T20:49:31+00:00",
+    "src": "ukrainealarm.com",
+    "url": "https://map.ukrainealarm.com/"
+   }
+  ],
+  "text": "Oro pavojus: visoje srityje – 4, dalyje srities – 10 (iš 26).",
+  "time": "2027-01-02T20:49:31+00:00",
+  "src": "ukrainealarm.com",
+  "url": "https://map.ukrainealarm.com/",
+  "air": "ok"
+ },
+ "_meta": {
+  "checked": "2027-01-02T20:49:31+00:00",
+  "sources": {
+   "lt72": {
+    "ok": false,
+    "err": "HTTPError: HTTP Error 403: Forbidden",
+    "type": "air"
+   },
+   "lrt": {
+    "ok": true,
+    "n": 0,
+    "ms": 214,
+    "type": "air2"
+   },
+   "meteoalarm-lithuania": {
+    "ok": true,
+    "n": 1,
+    "ms": 398,
+    "type": "weather"
+   },
+   "lv-nbs": {
+    "ok": true,
+    "n": 0,
+    "ms": 1772,
+    "type": "air"
+   },
+   "lsm": {
+    "ok": true,
+    "n": 0,
+    "ms": 483,
+    "type": "air2"
+   },
+   "meteoalarm-latvia": {
+    "ok": true,
+    "n": 0,
+    "ms": 1909,
+    "type": "weather"
+   },
+   "kriis": {
+    "ok": true,
+    "n": 0,
+    "ms": 738,
+    "type": "air"
+   },
+   "meteoalarm-estonia": {
+    "ok": true,
+    "n": 0,
+    "ms": 654,
+    "type": "weather"
+   },
+   "meteoalarm-finland": {
+    "ok": true,
+    "n": 20,
+    "ms": 2244,
+    "type": "weather"
+   },
+   "rcb": {
+    "ok": false,
+    "err": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+    "type": "air"
+   },
+   "meteoalarm-poland": {
+    "ok": true,
+    "n": 33,
+    "ms": 922,
+    "type": "weather"
+   },
+   "favt-kgd": {
+    "ok": true,
+    "n": 0,
+    "ms": 786,
+    "type": "air2",
+    "diag": {
+     "posts": 20,
+     "since": "2026-12-30T08:57+00:00",
+     "recent": [
+      "10058 '❗ ️Росавиация выпустила рекомендации (NOTAM) по использованию авиакомпаниями России воздуш'",
+      "10059 '❗️ Минтранс России и Росавиация совместно с авиакомпаниями продолжают мониторинг работы во'",
+      "10060 'Российские авиакомпании совместно с Минтрансом России и Росавиацией корректируют расписани'",
+      "10061 '❗️ В связи с обострением ситуации на Ближнем Востоке и ограничениями на использование возд'"
+     ],
+     "kgd": []
+    }
+   },
+   "ru-news-kgd": {
+    "ok": true,
+    "n": 0,
+    "ms": 2155,
+    "type": "air2"
+   },
+   "rosgidromet-kgd": {
+    "ok": true,
+    "n": 1,
+    "ms": 2406,
+    "type": "weather"
+   },
+   "ukrainealarm.com": {
+    "ok": true,
+    "n": 14,
+    "of": 26,
+    "ms": 516
+   }
+  }
+ }
+}
